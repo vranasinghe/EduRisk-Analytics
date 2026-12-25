@@ -1,0 +1,12 @@
+file,content
+dashboard/data/app_bundle.rds,"36 inputs, mark and result of all 40,248 undergraduate records, without student numbers"
+outputs/bayesian/sample_ids.csv,"Student numbers of the 10,000 records used for the Bayesian models"
+outputs/bayesian/models.rds,"Student numbers of the same 10,000 records, next to model settings"
+outputs/eda/tables/scatter_sample_ids.csv,"Student numbers of the 5,000 records drawn in scatter charts"
+outputs/models/classification_recipe.rds,"Student numbers of the 28,173 training records, next to preparation rules"
+outputs/models/regression_recipe.rds,"Student numbers of the 28,173 training records, next to preparation rules"
+outputs/models/fold_manifest.csv,"Student numbers and folds of the 28,173 training records"
+outputs/models/split_manifest.csv,"Student numbers and parts (training, validation, test) of all 40,248 records"
+outputs/models/test_evaluation.rds,"Student numbers, marks, results and predictions of the 6,039 test records"
+outputs/models/test_predictions.csv,"Student numbers, marks, results and predictions of the 6,039 test records"
+outputs/pca/pca_objects.rds,"Student numbers of the training records, next to component weights"

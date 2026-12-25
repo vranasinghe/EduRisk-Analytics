@@ -1,0 +1,4 @@
+"cohort","rule","n"
+"undergraduate","Age below 18 (synthetic realism concern, not invalid)",23092
+"undergraduate","Stress at ceiling 10 (generator clipping)",28061
+"undergraduate","Score equals zero (MAPE would be undefined)",1

@@ -1,0 +1,9 @@
+"measure","value","synthetic"
+"training_records",28173,TRUE
+"curve_gain",0.000627809361510493,TRUE
+"missed_curve_p",1.77133092202046e-11,TRUE
+"uneven_spread_p",1.01844868322676e-17,TRUE
+"largest_cook",0.00134641061047428,TRUE
+"adjusted_r2",0.642501918735302,TRUE
+"inside_below_50_training",0.940945694817262,TRUE
+"inside_below_50_validation",0.9248046875,TRUE

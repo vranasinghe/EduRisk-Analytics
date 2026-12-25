@@ -1,0 +1,5 @@
+"cohort","pass_status","n","percentage","denominator"
+"full","Fail",22611,22.611,100000
+"full","Pass",77389,77.389,100000
+"undergraduate","Fail",9053,22.493043132578,40248
+"undergraduate","Pass",31195,77.506956867422,40248

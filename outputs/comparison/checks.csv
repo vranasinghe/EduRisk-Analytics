@@ -1,0 +1,6 @@
+"check","passed"
+"Records used are only training and validation records",TRUE
+"Fitting the marks model with all inputs again gives the saved coefficients",TRUE
+"Fitting the saved marks model again gives the saved coefficients",TRUE
+"Fitting the saved failure model again gives the saved coefficients",TRUE
+"Validation errors of the saved models are repeated exactly",TRUE

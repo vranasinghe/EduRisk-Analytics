@@ -1,0 +1,14 @@
+"metric","value","synthetic"
+"n",28173,TRUE
+"parameters",67,TRUE
+"max_leverage",0.0130712126496855,TRUE
+"max_cook",0.000598450705555252,TRUE
+"cook_flags",2510,TRUE
+"leverage_flags",4509,TRUE
+"converged",1,TRUE
+"iterations",6,TRUE
+"near_boundary_probabilities",0,TRUE
+"max_abs_coefficient",13.386671975598,TRUE
+"max_abs_dfbetas",0.115620760088829,TRUE
+"residual_deviance",18371.4331128522,TRUE
+"null_deviance",30036.887479715,TRUE

@@ -1,0 +1,5 @@
+# Hashes of many files are recorded, so Git must never change line ends.
+* -text
+*.rds binary
+*.png binary
+*.pdf binary

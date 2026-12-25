@@ -1,0 +1,2 @@
+"phase","part","mode","real_weekly_records","simulated_weekly_records","tests","passed","failed","skipped","elapsed_seconds","finished_utc","simulated"
+10,"time series","smoke",0,23824,26,26,0,0,63.4301519393921,"2026-12-25 13:41:49 UTC",TRUE

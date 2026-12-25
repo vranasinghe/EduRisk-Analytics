@@ -1,0 +1,48 @@
+# Private notes and settings of one computer
+private/
+.Renviron
+.Rhistory
+.RData
+.Rproj.user/
+.vscode/
+.idea/
+*.log
+Rplots.pdf
+
+# Installed packages
+renv/library/
+renv/bootstrap-library/
+renv/cache/
+renv/staging/
+
+# The raw data and tables with full student records (see data/README.md)
+data/raw/*.csv
+outputs/data_quality/undergraduate_non_imputed.rds
+outputs/models/test_vault.rds
+outputs/models/classification_observations.csv
+outputs/models/regression_observations.csv
+
+# Large model files. The app works without them.
+outputs/models/development.rds
+outputs/models/linear_model.rds
+outputs/models/logistic_model.rds
+outputs/models/cv_recipes.rds
+outputs/models/cv_oof.csv
+outputs/models/rebuilt_files.csv
+outputs/pca/predictions.rds
+outputs/bayesian/predictions.rds
+outputs/bayesian/fits/full_36_tight.rds
+outputs/bayesian/fits/full_36_weak.rds
+outputs/bayesian/fits/full_36_wide.rds
+
+# The demo with made-up records
+outputs/demo/
+
+# The folder for a web host, written by scripts/build_deployment.R
+build/
+
+# Written again by every run
+outputs/*/tests/
+outputs/*/session_info.txt
+outputs/*/*testthat_results.rds
+outputs/*/*testthat_results.txt

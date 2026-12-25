@@ -1,0 +1,5 @@
+"design","residual_sd","parameters","explained","planning_only","synthetic"
+"crd",15.8515972107586,2,0,TRUE,TRUE
+"rcbd",14.2003576752183,4,0.197486198432601,TRUE,TRUE
+"ancova",13.7473775101869,5,0.247868702476516,TRUE,TRUE
+"ancova_difficulty",12.707055251262,7,0.357395474385584,TRUE,TRUE

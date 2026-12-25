@@ -1,0 +1,5 @@
+"configuration","n","aic","bic","scope","synthetic"
+"mean",28173,235653.736962019,235670.229200722,"same training records and marks response only",TRUE
+"previous",28173,227629.072409777,227653.810767831,"same training records and marks response only",TRUE
+"full",28173,206759.414297684,207320.150413584,"same training records and marks response only",TRUE
+"step_aic",28173,206698.265756178,206912.664859316,"same training records and marks response only",TRUE

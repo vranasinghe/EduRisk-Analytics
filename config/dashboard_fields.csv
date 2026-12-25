@@ -1,0 +1,37 @@
+"name","label","section","unit","choices","step"
+"previous_exam_score","Previous exam mark","main","marks","",0.5
+"study_hours_per_day","Study time","main","hours a day","",0.1
+"exam_difficulty","Exam difficulty","main","","Easy|Medium|Hard",
+"exam_preparation_days","Exam preparation","main","days","",1
+"practice_tests_completed","Practice tests completed","main","tests","",1
+"sleep_hours","Sleep","main","hours a night","",0.1
+"attendance_percentage","Attendance","main","%","",0.5
+"stress_level","Stress level","main","1 low to 10 high","",1
+"previous_gpa","Previous GPA","study","1 to 4","",0.01
+"assignment_completion_rate","Assignments completed","study","%","",0.5
+"self_study_hours","Self-study","study","hours a day","",0.1
+"class_participation","Class participation","study","","Low|Medium|High",
+"study_consistency","Study consistency","study","","Low|Medium|High",
+"study_method","Study method","study","","Flashcards|Group Study|Practice Tests|Self-Reading|Summarizing",
+"revision_frequency","Revision frequency","study","","Rarely|Weekly|Daily",
+"notes_quality","Notes quality","study","","Poor|Average|Excellent",
+"time_management_score","Time management","study","0 to 100 index","",0.5
+"private_tuition","Private tuition","study","","0|1",
+"exam_anxiety_level","Exam anxiety","wellbeing","1 low to 10 high","",0.1
+"sleep_quality","Sleep quality","wellbeing","","Poor|Fair|Good|Excellent",
+"motivation_level","Motivation","wellbeing","","Low|Medium|High",
+"physical_activity_hours","Physical activity","wellbeing","hours","",0.1
+"daily_screen_time","Screen time","wellbeing","hours a day","",0.1
+"break_frequency","Break frequency","wellbeing","","Rarely|Occasionally|Frequently",
+"age","Age","background","years","",1
+"gender","Gender","background","","Female|Male|Other",
+"school_type","School type","background","","Charter|Private|Public",
+"family_income","Family income","background","","Low|Lower-Middle|Middle|Upper-Middle|High",
+"parent_education","Parent education","background","","High School|Associate|Bachelor|Master|Doctorate",
+"urban_rural","Home area","background","","Rural|Suburban|Urban",
+"study_environment","Study environment","background","","Noisy|Moderate|Quiet",
+"internet_access","Internet access","background","","0|1",
+"device_availability","Study device","background","","None|Shared|Dedicated",
+"educational_app_usage","Learning app use","background","","Low|Moderate|High",
+"online_learning_hours","Online learning","background","hours","",0.1
+"online_course_hours","Online courses","background","hours","",0.1

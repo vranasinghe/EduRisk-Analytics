@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">How the study was designed</title>
+<desc id="d">The plan for each step was locked before its results. The synthetic records were then split into training, validation and test parts. The alert limit follows from assumed costs and was checked on records that the Bayesian model did not use. A support trial, weekly records and a check with real students are only planned.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#1a62b5"/></marker></defs>
+<rect width="1200" height="690" fill="#ffffff"/>
+<text x="30" y="52" font-size="28" font-weight="600" fill="#10264a">How the study was designed</text>
+<g><rect x="30" y="78" width="1140" height="88" rx="10" fill="#eef4fb" stroke="#b9cfe9" stroke-width="1.5"/>
+<text x="50" y="114" font-size="22" font-weight="600" fill="#10264a">Before each step</text>
+<text x="50" y="146" font-size="19" fill="#33415a">Inputs, settings and rules for a clear difference were written down and locked before its results.</text>
+</g>
+<g><rect x="30" y="210" width="360" height="190" rx="10" fill="#eef4fb" stroke="#b9cfe9" stroke-width="1.5"/>
+<text x="50" y="246" font-size="22" font-weight="600" fill="#10264a">Training</text>
+<text x="50" y="278" font-size="19" fill="#33415a">28,173 synthetic records</text>
+<text x="50" y="305" font-size="19" fill="#33415a">Fill gaps, scale, choose inputs</text>
+<text x="50" y="332" font-size="19" fill="#33415a">Fit the models</text>
+<text x="50" y="359" font-size="19" fill="#33415a">Five-fold comparison</text>
+</g>
+<g><rect x="420" y="210" width="360" height="190" rx="10" fill="#eef4fb" stroke="#b9cfe9" stroke-width="1.5"/>
+<text x="440" y="246" font-size="22" font-weight="600" fill="#10264a">Validation</text>
+<text x="440" y="278" font-size="19" fill="#33415a">6,036 records</text>
+<text x="440" y="305" font-size="19" fill="#33415a">Compare models and settings</text>
+<text x="440" y="332" font-size="19" fill="#33415a">Compare alert limits</text>
+<text x="440" y="359" font-size="19" fill="#33415a">Mistakes by student group</text>
+</g>
+<g><rect x="810" y="210" width="360" height="190" rx="10" fill="#10264a" stroke="#10264a" stroke-width="1.5"/>
+<text x="830" y="246" font-size="22" font-weight="600" fill="#ffffff">Test</text>
+<text x="830" y="278" font-size="19" fill="#dbe7f6">6,039 records</text>
+<text x="830" y="305" font-size="19" fill="#dbe7f6">Two final models scored once</text>
+<text x="830" y="332" font-size="19" fill="#dbe7f6">Later used again for the alert</text>
+<text x="830" y="359" font-size="19" fill="#dbe7f6">limits, and labelled so</text>
+</g>
+<g><rect x="30" y="444" width="1140" height="88" rx="10" fill="#eef4fb" stroke="#b9cfe9" stroke-width="1.5"/>
+<text x="50" y="480" font-size="22" font-weight="600" fill="#10264a">Alert rule</text>
+<text x="50" y="512" font-size="19" fill="#33415a">Assumed costs give a limit of 13.0%. Checked on 18,173 training records that the Bayesian model did not use.</text>
+</g>
+<g><rect x="30" y="576" width="1140" height="88" rx="10" fill="#ffffff" stroke="#7f93b2" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="50" y="612" font-size="22" font-weight="600" fill="#10264a">Only planned</text>
+<text x="50" y="644" font-size="19" fill="#33415a">A trial of support, dated weekly records, and a check with real students. None of this has been done with students.</text>
+</g>
+<path d="M210 168V206" fill="none" stroke="#1a62b5" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M600 168V206" fill="none" stroke="#1a62b5" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M990 168V206" fill="none" stroke="#1a62b5" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M392 305H416" fill="none" stroke="#1a62b5" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M782 305H806" fill="none" stroke="#1a62b5" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M600 402V440" fill="none" stroke="#1a62b5" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M600 534V572" fill="none" stroke="#1a62b5" stroke-width="2.5" marker-end="url(#a)"/>
+</svg>

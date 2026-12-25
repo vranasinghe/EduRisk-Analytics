@@ -1,0 +1,26 @@
+Package: eduriskanalytics
+Title: Student Performance Prediction and Decision Analysis on Synthetic Data
+Version: 0.2.0
+Authors@R: person("Project", "Team", role = c("aut", "cre"), email = "example@example.invalid")
+Description: A statistical modelling project on synthetic student exam records: data checks, hypothesis
+    tests, linear, logistic and Bayesian models, principal components, cost-based alert limits, a trial
+    plan and a Shiny app. This is a project folder, not an installable package.
+License: MIT for the code; CC BY-NC-SA 4.0 for texts, results and data files
+Encoding: UTF-8
+Depends:
+    R (>= 4.5.1)
+Imports:
+    bslib,
+    commonmark,
+    ggplot2,
+    htmltools,
+    httpuv,
+    MASS,
+    posterior,
+    processx,
+    renv,
+    rstan,
+    rstanarm,
+    shiny
+Suggests:
+    testthat

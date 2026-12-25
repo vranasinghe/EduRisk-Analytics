@@ -1,0 +1,3 @@
+"predictors","bayes_seconds","bayes_longest_chain_seconds","glm_seconds","synthetic"
+"core_4",20.84,7.982,0.0100000000000016,TRUE
+"full_36",61.94,50.876,0.23,TRUE

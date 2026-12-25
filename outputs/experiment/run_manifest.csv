@@ -1,0 +1,2 @@
+"phase","part","mode","planning_records","real_trials_run","simulated_trials","tests","passed","failed","skipped","elapsed_seconds","finished_utc","synthetic"
+10,"experimental design","smoke",28173,0,8000,26,26,0,0,18.5481460094452,"2026-12-25 09:29:15 UTC",TRUE

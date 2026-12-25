@@ -1,0 +1,937 @@
+"id","scenario","check","value","note","synthetic"
+"M01","available_case","Hedges_g_auxiliary","0.0165632289029682","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M01","available_case","variance_ratio","1.01131705468498","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M01","available_case","shape_Private","-0.068005;-0.052121","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M01","available_case","shape_Public","-0.046873;-0.11631","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M02","available_case","Hedges_g_auxiliary","0.00134357832908881","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M02","available_case","variance_ratio","1.00194414563099","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M02","available_case","shape_Female","-0.072963;-0.073413","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M02","available_case","shape_Male","-0.04807;-0.11325","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M03","available_case","Hedges_g_auxiliary","0.624237929053269","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M03","available_case","variance_ratio","1.09995678563891","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M03","available_case","shape_High","-0.20616;-0.46649","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M03","available_case","shape_Low","-0.11898;-0.12336","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M04","available_case","Hedges_g_auxiliary","-0.49955884159829","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M04","available_case","variance_ratio","1.39976541069879","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M04","available_case","shape_Fail","0.43193;0.06651","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M04","available_case","shape_Pass","0.50471;0.27042","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M05","available_case","Hedges_g_auxiliary","-0.341190753535393","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M05","available_case","variance_ratio","1.09345165752652","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M05","available_case","shape_Fail","-0.029544;-0.015562","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M05","available_case","shape_Pass","0.0029253;-0.13348","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M06","available_case","Hedges_g_auxiliary","-0.00344230638785744","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M06","available_case","variance_ratio","1.00007732916139","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M06","available_case","shape_High School","-0.056556;-0.11458","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M06","available_case","shape_Undergraduate","-0.057883;-0.09974","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"P01","available_case","minimum_expected","1804.16698966408","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"P01","available_case","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"P01","available_case","Fail_rate_Rural","0.233512030918838","Wilson 95% CI [0.22438242, 0.24289677]; n=8021",TRUE
+"P01","available_case","Fail_rate_Suburban","0.225149700598802","Wilson 95% CI [0.21835351, 0.23209461]; n=14195",TRUE
+"P01","available_case","Fail_rate_Urban","0.220940550133097","Wilson 95% CI [0.21494485, 0.22705512]; n=18032",TRUE
+"P02","available_case","minimum_expected","759.814997018485","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"P02","available_case","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"P02","available_case","Fail_rate_1","0.22362354217521","Wilson 95% CI [0.21939935, 0.22790532]; n=36870",TRUE
+"P02","available_case","Fail_rate_0","0.239194789816459","Wilson 95% CI [0.22511047, 0.25387162]; n=3378",TRUE
+"P03","available_case","minimum_expected","9100.47528","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"P03","available_case","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"P03","available_case","Fail_rate_High School","0.226904538760209","Wilson 95% CI [0.22356393, 0.23028026]; n=59752",TRUE
+"P03","available_case","Fail_rate_Undergraduate","0.22493043132578","Wilson 95% CI [0.22087764, 0.22903573]; n=40248",TRUE
+"C01","available_case","minimum_expected","766.406479825084","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C01","available_case","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C02","available_case","minimum_expected","910.96824686941","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C02","available_case","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C03","available_case","minimum_expected","1606.50839793282","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C03","available_case","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C04","available_case","minimum_expected","1822.16142417015","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C04","available_case","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C05","available_case","minimum_expected","1273.82216831498","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C05","available_case","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C06","available_case","minimum_expected","9100.47528","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C06","available_case","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C07","available_case","minimum_expected","5183.13744","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C07","available_case","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"L01","available_case","residual_skewness","0.940344220620108","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"L01","available_case","residual_excess_kurtosis","0.572173224999907","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"L01","available_case","Shapiro_p","5.85584495936944e-44","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"L01","available_case","residual_quantile_0.01","-12.3922915254237","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L01","available_case","residual_quantile_0.05","-11.6109467892922","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L01","available_case","residual_quantile_0.5","-1.91724218294174","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L01","available_case","residual_quantile_0.95","18.6942084745763","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L01","available_case","residual_quantile_0.99","26.1267702902115","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L01","available_case","max_leverage","0.000249500998003969","Report leverage; retain records",TRUE
+"L01","available_case","max_Cooks_distance","0.000983832731945809","Report influence; no automatic deletion",TRUE
+"L01","available_case","min_cell_n","4008","Small/empty factorial cells constrain inference",TRUE
+"L01","available_case","residual_group_variance_ratio","1.05985271428507","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"L02","available_case","residual_skewness","1.98557459076237","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"L02","available_case","residual_excess_kurtosis","5.97298961365884","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"L02","available_case","Shapiro_p","1.17400725026004e-57","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"L02","available_case","residual_quantile_0.01","-1.28212242277235","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L02","available_case","residual_quantile_0.05","-1.20212242277235","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L02","available_case","residual_quantile_0.5","-0.242122422772348","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L02","available_case","residual_quantile_0.95","2.26220585792202","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L02","available_case","residual_quantile_0.99","4.26373204753878","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L02","available_case","max_leverage","0.000246913580246946","Report leverage; retain records",TRUE
+"L02","available_case","max_Cooks_distance","0.0041074864322813","Report influence; no automatic deletion",TRUE
+"L02","available_case","min_cell_n","4050","Small/empty factorial cells constrain inference",TRUE
+"L02","available_case","residual_group_variance_ratio","1.11943734987276","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"L03","available_case","residual_skewness","0.936460497124987","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"L03","available_case","residual_excess_kurtosis","0.549752684224082","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"L03","available_case","Shapiro_p","6.61164732957571e-44","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"L03","available_case","residual_quantile_0.01","-12.4890970015885","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L03","available_case","residual_quantile_0.05","-11.6670199116888","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L03","available_case","residual_quantile_0.5","-1.94909700158853","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L03","available_case","residual_quantile_0.95","18.9622531068463","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L03","available_case","residual_quantile_0.99","25.3809029984115","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L03","available_case","max_leverage","0.000123441550425839","Report leverage; retain records",TRUE
+"L03","available_case","max_Cooks_distance","0.000907922139350724","Report influence; no automatic deletion",TRUE
+"L03","available_case","min_cell_n","8101","Small/empty factorial cells constrain inference",TRUE
+"L03","available_case","residual_group_variance_ratio","1.00544360868386","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"L04","available_case","residual_skewness","0.9295196482332","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"L04","available_case","residual_excess_kurtosis","0.529028149667037","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"L04","available_case","Shapiro_p","6.06587533530863e-43","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"L04","available_case","residual_quantile_0.01","-12.4794802226197","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L04","available_case","residual_quantile_0.05","-11.6794802226197","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L04","available_case","residual_quantile_0.5","-1.9423967398581","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L04","available_case","residual_quantile_0.95","18.8276032601419","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L04","available_case","residual_quantile_0.99","25.3476032601419","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L04","available_case","max_leverage","2.48459550785131e-05","Report leverage; retain records",TRUE
+"L04","available_case","max_Cooks_distance","0.000333201509663893","Report influence; no automatic deletion",TRUE
+"L04","available_case","min_cell_n","40248","Small/empty factorial cells constrain inference",TRUE
+"L04","available_case","residual_group_variance_ratio","1.00100685223165","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"A01","available_case","residual_skewness","-0.0557926253260906","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"A01","available_case","residual_excess_kurtosis","-0.0754328269960647","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"A01","available_case","Shapiro_p","0.0023881976799687","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"A01","available_case","residual_quantile_0.01","-35.3382085219952","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A01","available_case","residual_quantile_0.05","-24.7201641857475","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A01","available_case","residual_quantile_0.5","-0.030164185747469","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A01","available_case","residual_quantile_0.95","24.9198358142525","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A01","available_case","residual_quantile_0.99","33.5170914780048","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A01","available_case","max_leverage","9.9970008997367e-05","Report leverage; retain records",TRUE
+"A01","available_case","max_Cooks_distance","0.00054602402878847","Report influence; no automatic deletion",TRUE
+"A01","available_case","min_cell_n","10003","Small/empty factorial cells constrain inference",TRUE
+"A01","available_case","residual_group_variance_ratio","1.02866352335526","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"A02","available_case","residual_skewness","-0.0568230950031942","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"A02","available_case","residual_excess_kurtosis","-0.0975978863251252","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"A02","available_case","Shapiro_p","7.37737875928579e-07","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"A02","available_case","residual_quantile_0.01","-37.608743188679","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A02","available_case","residual_quantile_0.05","-26.0523168831172","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A02","available_case","residual_quantile_0.5","-0.00364446775044359","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A02","available_case","residual_quantile_0.95","26.3782530229201","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A02","available_case","residual_quantile_0.99","37.6667257774678","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A02","available_case","max_leverage","0.000519480519480243","Report leverage; retain records",TRUE
+"A02","available_case","max_Cooks_distance","0.00158585330222244","Report influence; no automatic deletion",TRUE
+"A02","available_case","min_cell_n","1925","Small/empty factorial cells constrain inference",TRUE
+"A02","available_case","residual_group_variance_ratio","1.04075530853767","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"A03","available_case","residual_skewness","-0.162367392329448","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"A03","available_case","residual_excess_kurtosis","-0.246444247782077","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"A03","available_case","Shapiro_p","8.2482088125905e-16","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"A03","available_case","residual_quantile_0.01","-18.8753788644588","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A03","available_case","residual_quantile_0.05","-13.3045384951881","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A03","available_case","residual_quantile_0.5","0.121379537229946","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A03","available_case","residual_quantile_0.95","13.5103839769835","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A03","available_case","residual_quantile_0.99","15.4313795372299","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A03","available_case","max_leverage","0.000109661147055585","Report leverage; retain records",TRUE
+"A03","available_case","max_Cooks_distance","0.000844765563023973","Report influence; no automatic deletion",TRUE
+"A03","available_case","min_cell_n","9119","Small/empty factorial cells constrain inference",TRUE
+"A03","available_case","residual_group_variance_ratio","1.0242331596021","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"A04","available_case","residual_skewness","-0.057904179952498","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"A04","available_case","residual_excess_kurtosis","-0.0990680758203419","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"A04","available_case","Shapiro_p","6.59905144331903e-07","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"A04","available_case","residual_quantile_0.01","-37.6237495010769","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A04","available_case","residual_quantile_0.05","-26.063846663608","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A04","available_case","residual_quantile_0.5","-0.0125312626059397","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A04","available_case","residual_quantile_0.95","26.3931137267427","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A04","available_case","residual_quantile_0.99","37.6574687373941","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A04","available_case","max_leverage","0.00125156445556956","Report leverage; retain records",TRUE
+"A04","available_case","max_Cooks_distance","0.00277108492662154","Report influence; no automatic deletion",TRUE
+"A04","available_case","min_cell_n","799","Small/empty factorial cells constrain inference",TRUE
+"A04","available_case","residual_group_variance_ratio","1.00442802351758","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"F01","available_case","residual_skewness","-0.0557603970784444","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"F01","available_case","residual_excess_kurtosis","-0.0746523363827278","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"F01","available_case","Shapiro_p","0.00189915640244234","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"F01","available_case","residual_quantile_0.01","-35.3262480063114","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F01","available_case","residual_quantile_0.05","-24.7461462304629","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F01","available_case","residual_quantile_0.5","-0.0394175729822619","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F01","available_case","residual_quantile_0.95","24.9540306817654","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F01","available_case","residual_quantile_0.99","33.4956156803376","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F01","available_case","max_leverage","0.00102564102564097","Report leverage; retain records",TRUE
+"F01","available_case","max_Cooks_distance","0.00148800269621365","Report influence; no automatic deletion",TRUE
+"F01","available_case","min_cell_n","975","Small/empty factorial cells constrain inference",TRUE
+"F01","available_case","residual_group_variance_ratio","1.07313858330529","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"F02","available_case","residual_skewness","-0.0583545603716105","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"F02","available_case","residual_excess_kurtosis","-0.0925791086813557","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"F02","available_case","Shapiro_p","2.279756537118e-05","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"F02","available_case","residual_quantile_0.01","-37.2923084711287","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F02","available_case","residual_quantile_0.05","-25.8244341563786","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F02","available_case","residual_quantile_0.5","0.00512596923652637","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F02","available_case","residual_quantile_0.95","26.250262341147","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F02","available_case","residual_quantile_0.99","36.0002796949548","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F02","available_case","max_leverage","0.00128040973111391","Report leverage; retain records",TRUE
+"F02","available_case","max_Cooks_distance","0.000652122019249459","Report influence; no automatic deletion",TRUE
+"F02","available_case","min_cell_n","781","Small/empty factorial cells constrain inference",TRUE
+"F02","available_case","residual_group_variance_ratio","1.12068187903973","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"F03","available_case","residual_skewness","-0.0550959945882144","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"F03","available_case","residual_excess_kurtosis","-0.0919177978909302","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"F03","available_case","Shapiro_p","9.61909437534371e-06","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"F03","available_case","residual_quantile_0.01","-37.4461409005308","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F03","available_case","residual_quantile_0.05","-25.834160138693","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F03","available_case","residual_quantile_0.5","-0.0168049990697008","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F03","available_case","residual_quantile_0.95","26.2905401353501","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F03","available_case","residual_quantile_0.99","36.9171916765352","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F03","available_case","max_leverage","0.00709219858156086","Report leverage; retain records",TRUE
+"F03","available_case","max_Cooks_distance","0.00626644044424173","Report influence; no automatic deletion",TRUE
+"F03","available_case","min_cell_n","141","Small/empty factorial cells constrain inference",TRUE
+"F03","available_case","residual_group_variance_ratio","1.29337727069057","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"F04","available_case","residual_skewness","-0.0529533091146518","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"F04","available_case","residual_excess_kurtosis","-0.0975830682430332","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"F04","available_case","Shapiro_p","1.98247017122592e-05","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"F04","available_case","residual_quantile_0.01","-37.2764652521863","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F04","available_case","residual_quantile_0.05","-25.7012232092895","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F04","available_case","residual_quantile_0.5","-0.0911652521862753","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F04","available_case","residual_quantile_0.95","26.0853347478137","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F04","available_case","residual_quantile_0.99","35.5200347478137","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F04","available_case","max_leverage","0.200000000000027","Report leverage; retain records",TRUE
+"F04","available_case","max_Cooks_distance","0.0381161704740943","Report influence; no automatic deletion",TRUE
+"F04","available_case","min_cell_n","5","Small/empty factorial cells constrain inference",TRUE
+"F04","available_case","residual_group_variance_ratio","2.06384116369702","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"F05","available_case","residual_skewness","-0.055972477921529","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"F05","available_case","residual_excess_kurtosis","-0.064122357876645","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"F05","available_case","Shapiro_p","0.00620165182409324","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"F05","available_case","residual_quantile_0.01","-35.2575582711357","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F05","available_case","residual_quantile_0.05","-24.7501641857474","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F05","available_case","residual_quantile_0.5","0.019835814252575","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F05","available_case","residual_quantile_0.95","24.9944240473549","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F05","available_case","residual_quantile_0.99","33.6636249685091","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F05","available_case","max_leverage","9.99700089972731e-05","Report leverage; retain records",TRUE
+"F05","available_case","max_Cooks_distance","0.000272602227504672","Report influence; no automatic deletion",TRUE
+"F05","available_case","min_cell_n","10003","Small/empty factorial cells constrain inference",TRUE
+"F05","available_case","residual_group_variance_ratio","1.03580378937432","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"S01","available_case","residual_skewness","-0.0540975317678055","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"S01","available_case","residual_excess_kurtosis","-0.0919956341914925","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"S01","available_case","Shapiro_p","1.22551949796764e-05","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"S01","available_case","residual_quantile_0.01","-37.4146428036405","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S01","available_case","residual_quantile_0.05","-25.7968500908468","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S01","available_case","residual_quantile_0.5","-0.0165702464424781","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S01","available_case","residual_quantile_0.95","26.192111402986","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S01","available_case","residual_quantile_0.99","36.1379418520883","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S01","available_case","max_leverage","0.00189849008567665","Report leverage; retain records",TRUE
+"S01","available_case","max_Cooks_distance","0.00127335240510251","Report influence; no automatic deletion",TRUE
+"S01","available_case","min_cell_n","9052","Small/empty factorial cells constrain inference",TRUE
+"S01","available_case","residual_group_variance_ratio","1.0208622036555","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"S01","available_case","max_abs_fitted_bin_residual_mean","0.409403347576198","Fitted-decile residual means assess departures from mean specification; no normality or linearity guarantee",TRUE
+"S01","available_case","fitted_bin_residual_sd_ratio","1.03948275488701","Fitted-decile spread ratio assesses nonconstant residual variation",TRUE
+"S02","available_case","residual_skewness","-0.0509701992691501","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"S02","available_case","residual_excess_kurtosis","-0.0996977407107318","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"S02","available_case","Shapiro_p","5.71783299575965e-05","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"S02","available_case","residual_quantile_0.01","-37.0166326731734","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S02","available_case","residual_quantile_0.05","-25.6837969368625","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S02","available_case","residual_quantile_0.5","-0.0475732446377468","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S02","available_case","residual_quantile_0.95","26.1123521238069","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S02","available_case","residual_quantile_0.99","35.5740183265149","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S02","available_case","max_leverage","0.00342104044199111","Report leverage; retain records",TRUE
+"S02","available_case","max_Cooks_distance","0.00166624507115116","Report influence; no automatic deletion",TRUE
+"S02","available_case","min_cell_n","40248","Small/empty factorial cells constrain inference",TRUE
+"S02","available_case","max_abs_fitted_bin_residual_mean","0.149476263750661","Fitted-decile residual means assess departures from mean specification; no normality or linearity guarantee",TRUE
+"S02","available_case","fitted_bin_residual_sd_ratio","1.06401571134163","Fitted-decile spread ratio assesses nonconstant residual variation",TRUE
+"M01","six_field_complete","Hedges_g_auxiliary","0.0260555646847481","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M01","six_field_complete","variance_ratio","1.00506993122104","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M01","six_field_complete","shape_Private","-0.055146;-0.037751","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M01","six_field_complete","shape_Public","-0.058849;-0.070001","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M02","six_field_complete","Hedges_g_auxiliary","-0.0134405171836385","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M02","six_field_complete","variance_ratio","1.01141705997258","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M02","six_field_complete","shape_Female","-0.070449;-0.044642","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M02","six_field_complete","shape_Male","-0.045121;-0.092809","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M03","six_field_complete","Hedges_g_auxiliary","0.639275795132926","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M03","six_field_complete","variance_ratio","1.12519844153996","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M03","six_field_complete","shape_High","-0.17782;-0.5197","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M03","six_field_complete","shape_Low","-0.11644;-0.13489","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M04","six_field_complete","Hedges_g_auxiliary","-0.507725086400595","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M04","six_field_complete","variance_ratio","1.42813764913755","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M04","six_field_complete","shape_Fail","0.44304;0.06936","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M04","six_field_complete","shape_Pass","0.50419;0.24403","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M05","six_field_complete","Hedges_g_auxiliary","-0.341674598225017","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M05","six_field_complete","variance_ratio","1.08058018959508","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M05","six_field_complete","shape_Fail","-0.050033;0.025632","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M05","six_field_complete","shape_Pass","0.0047001;-0.13404","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M06","six_field_complete","Hedges_g_auxiliary","-0.0020739186833518","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M06","six_field_complete","variance_ratio","1.00311875701107","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M06","six_field_complete","shape_High School","-0.066392;-0.10233","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M06","six_field_complete","shape_Undergraduate","-0.053243;-0.075254","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"P01","six_field_complete","minimum_expected","1085.8855760483","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"P01","six_field_complete","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"P01","six_field_complete","Fail_rate_Rural","0.236401240951396","Wilson 95% CI [0.22463756, 0.24858346]; n=4835",TRUE
+"P01","six_field_complete","Fail_rate_Suburban","0.222415391747798","Wilson 95% CI [0.21376497, 0.23131289]; n=8628",TRUE
+"P01","six_field_complete","Fail_rate_Urban","0.221009422520758","Wilson 95% CI [0.21325521, 0.22896353]; n=10719",TRUE
+"P02","six_field_complete","minimum_expected","457.037672649078","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"P02","six_field_complete","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"P02","six_field_complete","Fail_rate_1","0.223280805526708","Wilson 95% CI [0.21784442, 0.22881317]; n=22147",TRUE
+"P02","six_field_complete","Fail_rate_0","0.238820638820639","Wilson 95% CI [0.22079921, 0.25782627]; n=2035",TRUE
+"P03","six_field_complete","minimum_expected","5478.33629887287","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"P03","six_field_complete","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"P03","six_field_complete","Fail_rate_High School","0.227875112309075","Wilson 95% CI [0.22354830, 0.23226062]; n=35616",TRUE
+"P03","six_field_complete","Fail_rate_Undergraduate","0.224588536928294","Wilson 95% CI [0.21937281, 0.22989176]; n=24182",TRUE
+"C01","six_field_complete","minimum_expected","465.528988503846","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C01","six_field_complete","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C02","six_field_complete","minimum_expected","545.076379124969","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C02","six_field_complete","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C03","six_field_complete","minimum_expected","980.188156480026","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C03","six_field_complete","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C04","six_field_complete","minimum_expected","1105.42477876106","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C04","six_field_complete","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C05","six_field_complete","minimum_expected","813.684269291208","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C05","six_field_complete","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C06","six_field_complete","minimum_expected","5478.33629887287","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C06","six_field_complete","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C07","six_field_complete","minimum_expected","3092.81139837453","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C07","six_field_complete","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"L01","six_field_complete","residual_skewness","0.949371418545653","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"L01","six_field_complete","residual_excess_kurtosis","0.591353799562566","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"L01","six_field_complete","Shapiro_p","1.59112325011536e-43","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"L01","six_field_complete","residual_quantile_0.01","-12.3898138167566","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L01","six_field_complete","residual_quantile_0.05","-11.5949708150615","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L01","six_field_complete","residual_quantile_0.5","-1.89981381675656","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L01","six_field_complete","residual_quantile_0.95","18.8701426910981","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L01","six_field_complete","residual_quantile_0.99","26.5901861832434","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L01","six_field_complete","max_leverage","0.000414078674948233","Report leverage; retain records",TRUE
+"L01","six_field_complete","max_Cooks_distance","0.00161628020520876","Report influence; no automatic deletion",TRUE
+"L01","six_field_complete","min_cell_n","2415","Small/empty factorial cells constrain inference",TRUE
+"L01","six_field_complete","residual_group_variance_ratio","1.04469854523236","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"L02","six_field_complete","residual_skewness","2.01348746599113","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"L02","six_field_complete","residual_excess_kurtosis","6.09509706513171","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"L02","six_field_complete","Shapiro_p","1.99808140638826e-58","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"L02","six_field_complete","residual_quantile_0.01","-1.27965460403087","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L02","six_field_complete","residual_quantile_0.05","-1.19965460403087","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L02","six_field_complete","residual_quantile_0.5","-0.248519267364415","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L02","six_field_complete","residual_quantile_0.95","2.28034539596913","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L02","six_field_complete","residual_quantile_0.99","4.31647786256418","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L02","six_field_complete","max_leverage","0.000412031314379841","Report leverage; retain records",TRUE
+"L02","six_field_complete","max_Cooks_distance","0.00681590437252488","Report influence; no automatic deletion",TRUE
+"L02","six_field_complete","min_cell_n","2427","Small/empty factorial cells constrain inference",TRUE
+"L02","six_field_complete","residual_group_variance_ratio","1.09103837183136","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"L03","six_field_complete","residual_skewness","0.949686622042975","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"L03","six_field_complete","residual_excess_kurtosis","0.573457288127025","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"L03","six_field_complete","Shapiro_p","8.85424301687301e-44","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"L03","six_field_complete","residual_quantile_0.01","-12.4802908940954","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L03","six_field_complete","residual_quantile_0.05","-11.6605830289407","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L03","six_field_complete","residual_quantile_0.5","-1.97808208045504","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L03","six_field_complete","residual_quantile_0.95","19.2087776313622","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L03","six_field_complete","residual_quantile_0.99","25.5697776313622","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L03","six_field_complete","max_leverage","0.000203169443315693","Report leverage; retain records",TRUE
+"L03","six_field_complete","max_Cooks_distance","0.00128436774669203","Report influence; no automatic deletion",TRUE
+"L03","six_field_complete","min_cell_n","4922","Small/empty factorial cells constrain inference",TRUE
+"L03","six_field_complete","residual_group_variance_ratio","1.02136487436402","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"L04","six_field_complete","residual_skewness","0.938650625030642","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"L04","six_field_complete","residual_excess_kurtosis","0.55075106380141","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"L04","six_field_complete","Shapiro_p","3.47974517866404e-43","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"L04","six_field_complete","residual_quantile_0.01","-12.4828165064084","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L04","six_field_complete","residual_quantile_0.05","-11.6875614892183","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L04","six_field_complete","residual_quantile_0.5","-1.94756148921835","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L04","six_field_complete","residual_quantile_0.95","18.9480964854089","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L04","six_field_complete","residual_quantile_0.99","25.4573302456373","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L04","six_field_complete","max_leverage","4.13530725332586e-05","Report leverage; retain records",TRUE
+"L04","six_field_complete","max_Cooks_distance","0.000548473618345118","Report influence; no automatic deletion",TRUE
+"L04","six_field_complete","min_cell_n","24182","Small/empty factorial cells constrain inference",TRUE
+"L04","six_field_complete","residual_group_variance_ratio","1.00104415765214","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"A01","six_field_complete","residual_skewness","-0.0463119009990756","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"A01","six_field_complete","residual_excess_kurtosis","-0.0628655109943881","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"A01","six_field_complete","Shapiro_p","0.00356751875043938","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"A01","six_field_complete","residual_quantile_0.01","-35.6052941657802","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A01","six_field_complete","residual_quantile_0.05","-24.6414050420169","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A01","six_field_complete","residual_quantile_0.5","-0.01334960389854","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A01","six_field_complete","residual_quantile_0.95","25.0578727462676","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A01","six_field_complete","residual_quantile_0.99","33.9016560244681","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A01","six_field_complete","max_leverage","0.000168067226890781","Report leverage; retain records",TRUE
+"A01","six_field_complete","max_Cooks_distance","0.000900468088497939","Report influence; no automatic deletion",TRUE
+"A01","six_field_complete","min_cell_n","5950","Small/empty factorial cells constrain inference",TRUE
+"A01","six_field_complete","residual_group_variance_ratio","1.03066234973891","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"A02","six_field_complete","residual_skewness","-0.053257161384892","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"A02","six_field_complete","residual_excess_kurtosis","-0.0757477629692849","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"A02","six_field_complete","Shapiro_p","3.22692937800535e-06","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"A02","six_field_complete","residual_quantile_0.01","-38.0282623784047","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A02","six_field_complete","residual_quantile_0.05","-26.0039494405305","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A02","six_field_complete","residual_quantile_0.5","-0.0339494405305177","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A02","six_field_complete","residual_quantile_0.95","26.5183751056041","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A02","six_field_complete","residual_quantile_0.99","37.7577504991563","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A02","six_field_complete","max_leverage","0.00082169268693526","Report leverage; retain records",TRUE
+"A02","six_field_complete","max_Cooks_distance","0.00247607903863063","Report influence; no automatic deletion",TRUE
+"A02","six_field_complete","min_cell_n","1217","Small/empty factorial cells constrain inference",TRUE
+"A02","six_field_complete","residual_group_variance_ratio","1.03605786541489","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"A03","six_field_complete","residual_skewness","-0.165947925761107","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"A03","six_field_complete","residual_excess_kurtosis","-0.252667200046262","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"A03","six_field_complete","Shapiro_p","8.25323118868362e-17","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"A03","six_field_complete","residual_quantile_0.01","-18.9410885143571","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A03","six_field_complete","residual_quantile_0.05","-13.3559536855729","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A03","six_field_complete","residual_quantile_0.5","0.110811485642943","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A03","six_field_complete","residual_quantile_0.95","13.4504632948145","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A03","six_field_complete","residual_quantile_0.99","15.3908114856429","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A03","six_field_complete","max_leverage","0.000164609053497907","Report leverage; retain records",TRUE
+"A03","six_field_complete","max_Cooks_distance","0.0012606679369156","Report influence; no automatic deletion",TRUE
+"A03","six_field_complete","min_cell_n","6075","Small/empty factorial cells constrain inference",TRUE
+"A03","six_field_complete","residual_group_variance_ratio","1.04410633424425","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"A04","six_field_complete","residual_skewness","-0.0534427343762151","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"A04","six_field_complete","residual_excess_kurtosis","-0.0740545479896939","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"A04","six_field_complete","Shapiro_p","3.75688855770878e-06","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"A04","six_field_complete","residual_quantile_0.01","-37.9639712065152","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A04","six_field_complete","residual_quantile_0.05","-26.0327067226891","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A04","six_field_complete","residual_quantile_0.5","-0.0427067226891015","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A04","six_field_complete","residual_quantile_0.95","26.5704708581804","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A04","six_field_complete","residual_quantile_0.99","37.7510932773109","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A04","six_field_complete","max_leverage","0.00201207243460828","Report leverage; retain records",TRUE
+"A04","six_field_complete","max_Cooks_distance","0.00418379309220343","Report influence; no automatic deletion",TRUE
+"A04","six_field_complete","min_cell_n","497","Small/empty factorial cells constrain inference",TRUE
+"A04","six_field_complete","residual_group_variance_ratio","1.01909254303316","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"F01","six_field_complete","residual_skewness","-0.0465910441194278","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"F01","six_field_complete","residual_excess_kurtosis","-0.062246001226367","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"F01","six_field_complete","Shapiro_p","0.003647986663466","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"F01","six_field_complete","residual_quantile_0.01","-35.6193852176668","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F01","six_field_complete","residual_quantile_0.05","-24.5903050485612","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F01","six_field_complete","residual_quantile_0.5","-0.00173235042346904","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F01","six_field_complete","residual_quantile_0.95","25.0292585847515","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F01","six_field_complete","residual_quantile_0.99","33.8972970335732","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F01","six_field_complete","max_leverage","0.00176366843033493","Report leverage; retain records",TRUE
+"F01","six_field_complete","max_Cooks_distance","0.00167773541881336","Report influence; no automatic deletion",TRUE
+"F01","six_field_complete","min_cell_n","567","Small/empty factorial cells constrain inference",TRUE
+"F01","six_field_complete","residual_group_variance_ratio","1.09381951074412","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"F02","six_field_complete","residual_skewness","-0.054892512170643","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"F02","six_field_complete","residual_excess_kurtosis","-0.0778457769684189","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"F02","six_field_complete","Shapiro_p","8.67589821657955e-05","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"F02","six_field_complete","residual_quantile_0.01","-37.4225243814516","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F02","six_field_complete","residual_quantile_0.05","-25.8174447010691","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F02","six_field_complete","residual_quantile_0.5","-0.0470249728556476","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F02","six_field_complete","residual_quantile_0.95","26.2741974978755","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F02","six_field_complete","residual_quantile_0.99","36.1297347722238","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F02","six_field_complete","max_leverage","0.00216919739696315","Report leverage; retain records",TRUE
+"F02","six_field_complete","max_Cooks_distance","0.00111586031226707","Report influence; no automatic deletion",TRUE
+"F02","six_field_complete","min_cell_n","461","Small/empty factorial cells constrain inference",TRUE
+"F02","six_field_complete","residual_group_variance_ratio","1.17031754298435","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"F03","six_field_complete","residual_skewness","-0.0510429470122076","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"F03","six_field_complete","residual_excess_kurtosis","-0.0729175581007202","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"F03","six_field_complete","Shapiro_p","2.95970533081985e-05","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"F03","six_field_complete","residual_quantile_0.01","-37.6119308474101","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F03","six_field_complete","residual_quantile_0.05","-25.9516399988197","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F03","six_field_complete","residual_quantile_0.5","-0.081384705466544","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F03","six_field_complete","residual_quantile_0.95","26.4717499476906","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F03","six_field_complete","residual_quantile_0.99","37.0070779712338","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F03","six_field_complete","max_leverage","0.012048192771083","Report leverage; retain records",TRUE
+"F03","six_field_complete","max_Cooks_distance","0.0101152107160377","Report influence; no automatic deletion",TRUE
+"F03","six_field_complete","min_cell_n","83","Small/empty factorial cells constrain inference",TRUE
+"F03","six_field_complete","residual_group_variance_ratio","1.18264035459075","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"F04","six_field_complete","residual_skewness","-0.0469477853501304","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"F04","six_field_complete","residual_excess_kurtosis","-0.073422425016239","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"F04","six_field_complete","Shapiro_p","5.69110393281098e-05","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"F04","six_field_complete","residual_quantile_0.01","-37.3924404097436","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F04","six_field_complete","residual_quantile_0.05","-25.82242029989","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F04","six_field_complete","residual_quantile_0.5","-0.0805404097436044","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F04","six_field_complete","residual_quantile_0.95","26.1589595902564","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F04","six_field_complete","residual_quantile_0.99","35.9094595902564","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F04","six_field_complete","max_leverage","0.500000000000056","Report leverage; retain records",TRUE
+"F04","six_field_complete","max_Cooks_distance","0.0131933240487097","Report influence; no automatic deletion",TRUE
+"F04","six_field_complete","min_cell_n","2","Small/empty factorial cells constrain inference",TRUE
+"F04","six_field_complete","residual_group_variance_ratio","8.89243366920953","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"F05","six_field_complete","residual_skewness","-0.0556468475746274","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"F05","six_field_complete","residual_excess_kurtosis","-0.0645060354401856","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"F05","six_field_complete","Shapiro_p","0.00202589849408051","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"F05","six_field_complete","residual_quantile_0.01","-35.4355807761688","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F05","six_field_complete","residual_quantile_0.05","-24.7476275453122","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F05","six_field_complete","residual_quantile_0.5","0.0223724546878191","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F05","six_field_complete","residual_quantile_0.95","25.0223724546878","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F05","six_field_complete","residual_quantile_0.99","33.8048225079327","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F05","six_field_complete","max_leverage","0.000168067226890715","Report leverage; retain records",TRUE
+"F05","six_field_complete","max_Cooks_distance","0.000449079197234901","Report influence; no automatic deletion",TRUE
+"F05","six_field_complete","min_cell_n","5950","Small/empty factorial cells constrain inference",TRUE
+"F05","six_field_complete","residual_group_variance_ratio","1.04702969290095","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"S01","six_field_complete","residual_skewness","-0.0503503854485342","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"S01","six_field_complete","residual_excess_kurtosis","-0.0759003235665574","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"S01","six_field_complete","Shapiro_p","0.000123888277900448","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"S01","six_field_complete","residual_quantile_0.01","-37.7042454606291","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S01","six_field_complete","residual_quantile_0.05","-25.8810240515443","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S01","six_field_complete","residual_quantile_0.5","-0.0821950232837693","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S01","six_field_complete","residual_quantile_0.95","26.3716021460533","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S01","six_field_complete","residual_quantile_0.99","36.1823521136064","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S01","six_field_complete","max_leverage","0.00283212060828173","Report leverage; retain records",TRUE
+"S01","six_field_complete","max_Cooks_distance","0.00167479195124643","Report influence; no automatic deletion",TRUE
+"S01","six_field_complete","min_cell_n","6075","Small/empty factorial cells constrain inference",TRUE
+"S01","six_field_complete","residual_group_variance_ratio","1.0174053258348","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"S01","six_field_complete","max_abs_fitted_bin_residual_mean","0.645186340495734","Fitted-decile residual means assess departures from mean specification; no normality or linearity guarantee",TRUE
+"S01","six_field_complete","fitted_bin_residual_sd_ratio","1.05511212615322","Fitted-decile spread ratio assesses nonconstant residual variation",TRUE
+"S02","six_field_complete","residual_skewness","-0.0426863692114079","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"S02","six_field_complete","residual_excess_kurtosis","-0.0797411950433502","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"S02","six_field_complete","Shapiro_p","6.94026807187095e-05","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"S02","six_field_complete","residual_quantile_0.01","-37.1000320872663","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S02","six_field_complete","residual_quantile_0.05","-25.7951481553337","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S02","six_field_complete","residual_quantile_0.5","-0.0758231017273969","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S02","six_field_complete","residual_quantile_0.95","26.2559412822753","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S02","six_field_complete","residual_quantile_0.99","35.781885738953","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S02","six_field_complete","max_leverage","0.00591240268642144","Report leverage; retain records",TRUE
+"S02","six_field_complete","max_Cooks_distance","0.00271090666443269","Report influence; no automatic deletion",TRUE
+"S02","six_field_complete","min_cell_n","24182","Small/empty factorial cells constrain inference",TRUE
+"S02","six_field_complete","max_abs_fitted_bin_residual_mean","0.429840882769724","Fitted-decile residual means assess departures from mean specification; no normality or linearity guarantee",TRUE
+"S02","six_field_complete","fitted_bin_residual_sd_ratio","1.08327896522442","Fitted-decile spread ratio assesses nonconstant residual variation",TRUE
+"M01","retrospective_single_imputation","Hedges_g_auxiliary","0.0165632289029682","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M01","retrospective_single_imputation","variance_ratio","1.01131705468498","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M01","retrospective_single_imputation","shape_Private","-0.068005;-0.052121","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M01","retrospective_single_imputation","shape_Public","-0.046873;-0.11631","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M02","retrospective_single_imputation","Hedges_g_auxiliary","0.00134357832908881","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M02","retrospective_single_imputation","variance_ratio","1.00194414563099","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M02","retrospective_single_imputation","shape_Female","-0.072963;-0.073413","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M02","retrospective_single_imputation","shape_Male","-0.04807;-0.11325","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M03","retrospective_single_imputation","Hedges_g_auxiliary","0.591120250360945","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M03","retrospective_single_imputation","variance_ratio","1.09191684447303","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M03","retrospective_single_imputation","shape_High","-0.11358;-0.28712","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M03","retrospective_single_imputation","shape_Low","-0.20751;0.15921","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M04","retrospective_single_imputation","Hedges_g_auxiliary","-0.49955884159829","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M04","retrospective_single_imputation","variance_ratio","1.39976541069879","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M04","retrospective_single_imputation","shape_Fail","0.43193;0.06651","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M04","retrospective_single_imputation","shape_Pass","0.50471;0.27042","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M05","retrospective_single_imputation","Hedges_g_auxiliary","-0.341190753535393","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M05","retrospective_single_imputation","variance_ratio","1.09345165752652","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M05","retrospective_single_imputation","shape_Fail","-0.029544;-0.015562","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M05","retrospective_single_imputation","shape_Pass","0.0029253;-0.13348","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M06","retrospective_single_imputation","Hedges_g_auxiliary","-0.00344230638785744","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M06","retrospective_single_imputation","variance_ratio","1.00007732916139","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M06","retrospective_single_imputation","shape_High School","-0.056556;-0.11458","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M06","retrospective_single_imputation","shape_Undergraduate","-0.057883;-0.09974","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"P01","retrospective_single_imputation","minimum_expected","1804.16698966408","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"P01","retrospective_single_imputation","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"P01","retrospective_single_imputation","Fail_rate_Rural","0.233512030918838","Wilson 95% CI [0.22438242, 0.24289677]; n=8021",TRUE
+"P01","retrospective_single_imputation","Fail_rate_Suburban","0.225149700598802","Wilson 95% CI [0.21835351, 0.23209461]; n=14195",TRUE
+"P01","retrospective_single_imputation","Fail_rate_Urban","0.220940550133097","Wilson 95% CI [0.21494485, 0.22705512]; n=18032",TRUE
+"P02","retrospective_single_imputation","minimum_expected","759.814997018485","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"P02","retrospective_single_imputation","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"P02","retrospective_single_imputation","Fail_rate_1","0.22362354217521","Wilson 95% CI [0.21939935, 0.22790532]; n=36870",TRUE
+"P02","retrospective_single_imputation","Fail_rate_0","0.239194789816459","Wilson 95% CI [0.22511047, 0.25387162]; n=3378",TRUE
+"P03","retrospective_single_imputation","minimum_expected","9100.47528","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"P03","retrospective_single_imputation","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"P03","retrospective_single_imputation","Fail_rate_High School","0.226904538760209","Wilson 95% CI [0.22356393, 0.23028026]; n=59752",TRUE
+"P03","retrospective_single_imputation","Fail_rate_Undergraduate","0.22493043132578","Wilson 95% CI [0.22087764, 0.22903573]; n=40248",TRUE
+"C01","retrospective_single_imputation","minimum_expected","766.406479825084","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C01","retrospective_single_imputation","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C02","retrospective_single_imputation","minimum_expected","910.96824686941","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C02","retrospective_single_imputation","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C03","retrospective_single_imputation","minimum_expected","1606.50839793282","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C03","retrospective_single_imputation","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C04","retrospective_single_imputation","minimum_expected","1822.16142417015","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C04","retrospective_single_imputation","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C05","retrospective_single_imputation","minimum_expected","615.184729676009","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C05","retrospective_single_imputation","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C06","retrospective_single_imputation","minimum_expected","9100.47528","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C06","retrospective_single_imputation","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C07","retrospective_single_imputation","minimum_expected","5183.13744","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C07","retrospective_single_imputation","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"L01","retrospective_single_imputation","residual_skewness","0.940344220620108","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"L01","retrospective_single_imputation","residual_excess_kurtosis","0.572173224999907","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"L01","retrospective_single_imputation","Shapiro_p","5.85584495936944e-44","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"L01","retrospective_single_imputation","residual_quantile_0.01","-12.3922915254237","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L01","retrospective_single_imputation","residual_quantile_0.05","-11.6109467892922","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L01","retrospective_single_imputation","residual_quantile_0.5","-1.91724218294174","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L01","retrospective_single_imputation","residual_quantile_0.95","18.6942084745763","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L01","retrospective_single_imputation","residual_quantile_0.99","26.1267702902115","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L01","retrospective_single_imputation","max_leverage","0.000249500998003969","Report leverage; retain records",TRUE
+"L01","retrospective_single_imputation","max_Cooks_distance","0.000983832731945809","Report influence; no automatic deletion",TRUE
+"L01","retrospective_single_imputation","min_cell_n","4008","Small/empty factorial cells constrain inference",TRUE
+"L01","retrospective_single_imputation","residual_group_variance_ratio","1.05985271428507","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"L02","retrospective_single_imputation","residual_skewness","1.98557459076237","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"L02","retrospective_single_imputation","residual_excess_kurtosis","5.97298961365884","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"L02","retrospective_single_imputation","Shapiro_p","1.17400725026004e-57","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"L02","retrospective_single_imputation","residual_quantile_0.01","-1.28212242277235","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L02","retrospective_single_imputation","residual_quantile_0.05","-1.20212242277235","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L02","retrospective_single_imputation","residual_quantile_0.5","-0.242122422772348","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L02","retrospective_single_imputation","residual_quantile_0.95","2.26220585792202","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L02","retrospective_single_imputation","residual_quantile_0.99","4.26373204753878","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L02","retrospective_single_imputation","max_leverage","0.000246913580246946","Report leverage; retain records",TRUE
+"L02","retrospective_single_imputation","max_Cooks_distance","0.0041074864322813","Report influence; no automatic deletion",TRUE
+"L02","retrospective_single_imputation","min_cell_n","4050","Small/empty factorial cells constrain inference",TRUE
+"L02","retrospective_single_imputation","residual_group_variance_ratio","1.11943734987276","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"L03","retrospective_single_imputation","residual_skewness","0.936460497124987","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"L03","retrospective_single_imputation","residual_excess_kurtosis","0.549752684224082","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"L03","retrospective_single_imputation","Shapiro_p","6.61164732957571e-44","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"L03","retrospective_single_imputation","residual_quantile_0.01","-12.4890970015885","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L03","retrospective_single_imputation","residual_quantile_0.05","-11.6670199116888","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L03","retrospective_single_imputation","residual_quantile_0.5","-1.94909700158853","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L03","retrospective_single_imputation","residual_quantile_0.95","18.9622531068463","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L03","retrospective_single_imputation","residual_quantile_0.99","25.3809029984115","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L03","retrospective_single_imputation","max_leverage","0.000123441550425839","Report leverage; retain records",TRUE
+"L03","retrospective_single_imputation","max_Cooks_distance","0.000907922139350724","Report influence; no automatic deletion",TRUE
+"L03","retrospective_single_imputation","min_cell_n","8101","Small/empty factorial cells constrain inference",TRUE
+"L03","retrospective_single_imputation","residual_group_variance_ratio","1.00544360868386","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"L04","retrospective_single_imputation","residual_skewness","0.9295196482332","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"L04","retrospective_single_imputation","residual_excess_kurtosis","0.529028149667037","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"L04","retrospective_single_imputation","Shapiro_p","6.06587533530863e-43","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"L04","retrospective_single_imputation","residual_quantile_0.01","-12.4794802226197","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L04","retrospective_single_imputation","residual_quantile_0.05","-11.6794802226197","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L04","retrospective_single_imputation","residual_quantile_0.5","-1.9423967398581","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L04","retrospective_single_imputation","residual_quantile_0.95","18.8276032601419","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L04","retrospective_single_imputation","residual_quantile_0.99","25.3476032601419","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L04","retrospective_single_imputation","max_leverage","2.48459550785131e-05","Report leverage; retain records",TRUE
+"L04","retrospective_single_imputation","max_Cooks_distance","0.000333201509663893","Report influence; no automatic deletion",TRUE
+"L04","retrospective_single_imputation","min_cell_n","40248","Small/empty factorial cells constrain inference",TRUE
+"L04","retrospective_single_imputation","residual_group_variance_ratio","1.00100685223165","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"A01","retrospective_single_imputation","residual_skewness","-0.0557926253260906","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"A01","retrospective_single_imputation","residual_excess_kurtosis","-0.0754328269960647","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"A01","retrospective_single_imputation","Shapiro_p","0.0023881976799687","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"A01","retrospective_single_imputation","residual_quantile_0.01","-35.3382085219952","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A01","retrospective_single_imputation","residual_quantile_0.05","-24.7201641857475","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A01","retrospective_single_imputation","residual_quantile_0.5","-0.030164185747469","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A01","retrospective_single_imputation","residual_quantile_0.95","24.9198358142525","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A01","retrospective_single_imputation","residual_quantile_0.99","33.5170914780048","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A01","retrospective_single_imputation","max_leverage","9.9970008997367e-05","Report leverage; retain records",TRUE
+"A01","retrospective_single_imputation","max_Cooks_distance","0.00054602402878847","Report influence; no automatic deletion",TRUE
+"A01","retrospective_single_imputation","min_cell_n","10003","Small/empty factorial cells constrain inference",TRUE
+"A01","retrospective_single_imputation","residual_group_variance_ratio","1.02866352335526","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"A02","retrospective_single_imputation","residual_skewness","-0.057891147307354","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"A02","retrospective_single_imputation","residual_excess_kurtosis","-0.0998075226782715","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"A02","retrospective_single_imputation","Shapiro_p","5.54445635169762e-07","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"A02","retrospective_single_imputation","residual_quantile_0.01","-37.633238797695","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A02","retrospective_single_imputation","residual_quantile_0.05","-26.0731798131287","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A02","retrospective_single_imputation","residual_quantile_0.5","0.00363927427964394","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A02","retrospective_single_imputation","residual_quantile_0.95","26.3591723457726","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A02","retrospective_single_imputation","residual_quantile_0.99","37.542404329339","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A02","retrospective_single_imputation","max_leverage","0.000519480519480358","Report leverage; retain records",TRUE
+"A02","retrospective_single_imputation","max_Cooks_distance","0.00132045284501319","Report influence; no automatic deletion",TRUE
+"A02","retrospective_single_imputation","min_cell_n","1925","Small/empty factorial cells constrain inference",TRUE
+"A02","retrospective_single_imputation","residual_group_variance_ratio","1.04574097791404","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"A03","retrospective_single_imputation","residual_skewness","-0.175803791954187","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"A03","retrospective_single_imputation","residual_excess_kurtosis","0.0509276451626999","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"A03","retrospective_single_imputation","Shapiro_p","4.21652999586874e-19","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"A03","retrospective_single_imputation","residual_quantile_0.01","-18.6128778874433","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A03","retrospective_single_imputation","residual_quantile_0.05","-12.9273772810327","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A03","retrospective_single_imputation","residual_quantile_0.5","0.0924221125567182","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A03","retrospective_single_imputation","residual_quantile_0.95","13.0527946673193","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A03","retrospective_single_imputation","residual_quantile_0.99","15.4203439338052","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A03","retrospective_single_imputation","max_leverage","9.96909580301144e-05","Report leverage; retain records",TRUE
+"A03","retrospective_single_imputation","max_Cooks_distance","0.000843407231684597","Report influence; no automatic deletion",TRUE
+"A03","retrospective_single_imputation","min_cell_n","10031","Small/empty factorial cells constrain inference",TRUE
+"A03","retrospective_single_imputation","residual_group_variance_ratio","1.03409986971896","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"A04","retrospective_single_imputation","residual_skewness","-0.057904179952498","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"A04","retrospective_single_imputation","residual_excess_kurtosis","-0.0990680758203419","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"A04","retrospective_single_imputation","Shapiro_p","6.59905144331903e-07","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"A04","retrospective_single_imputation","residual_quantile_0.01","-37.6237495010769","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A04","retrospective_single_imputation","residual_quantile_0.05","-26.063846663608","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A04","retrospective_single_imputation","residual_quantile_0.5","-0.0125312626059397","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A04","retrospective_single_imputation","residual_quantile_0.95","26.3931137267427","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A04","retrospective_single_imputation","residual_quantile_0.99","37.6574687373941","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A04","retrospective_single_imputation","max_leverage","0.00125156445556956","Report leverage; retain records",TRUE
+"A04","retrospective_single_imputation","max_Cooks_distance","0.00277108492662154","Report influence; no automatic deletion",TRUE
+"A04","retrospective_single_imputation","min_cell_n","799","Small/empty factorial cells constrain inference",TRUE
+"A04","retrospective_single_imputation","residual_group_variance_ratio","1.00442802351758","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"F01","retrospective_single_imputation","residual_skewness","-0.0557603970784444","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"F01","retrospective_single_imputation","residual_excess_kurtosis","-0.0746523363827278","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"F01","retrospective_single_imputation","Shapiro_p","0.00189915640244234","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"F01","retrospective_single_imputation","residual_quantile_0.01","-35.3262480063114","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F01","retrospective_single_imputation","residual_quantile_0.05","-24.7461462304629","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F01","retrospective_single_imputation","residual_quantile_0.5","-0.0394175729822619","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F01","retrospective_single_imputation","residual_quantile_0.95","24.9540306817654","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F01","retrospective_single_imputation","residual_quantile_0.99","33.4956156803376","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F01","retrospective_single_imputation","max_leverage","0.00102564102564097","Report leverage; retain records",TRUE
+"F01","retrospective_single_imputation","max_Cooks_distance","0.00148800269621365","Report influence; no automatic deletion",TRUE
+"F01","retrospective_single_imputation","min_cell_n","975","Small/empty factorial cells constrain inference",TRUE
+"F01","retrospective_single_imputation","residual_group_variance_ratio","1.07313858330529","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"F02","retrospective_single_imputation","residual_skewness","-0.0583545603716105","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"F02","retrospective_single_imputation","residual_excess_kurtosis","-0.0925791086813557","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"F02","retrospective_single_imputation","Shapiro_p","2.279756537118e-05","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"F02","retrospective_single_imputation","residual_quantile_0.01","-37.2923084711287","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F02","retrospective_single_imputation","residual_quantile_0.05","-25.8244341563786","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F02","retrospective_single_imputation","residual_quantile_0.5","0.00512596923652637","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F02","retrospective_single_imputation","residual_quantile_0.95","26.250262341147","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F02","retrospective_single_imputation","residual_quantile_0.99","36.0002796949548","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F02","retrospective_single_imputation","max_leverage","0.00128040973111391","Report leverage; retain records",TRUE
+"F02","retrospective_single_imputation","max_Cooks_distance","0.000652122019249459","Report influence; no automatic deletion",TRUE
+"F02","retrospective_single_imputation","min_cell_n","781","Small/empty factorial cells constrain inference",TRUE
+"F02","retrospective_single_imputation","residual_group_variance_ratio","1.12068187903973","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"F03","retrospective_single_imputation","residual_skewness","-0.056550384462813","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"F03","retrospective_single_imputation","residual_excess_kurtosis","-0.0986476604204882","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"F03","retrospective_single_imputation","Shapiro_p","1.74013968582745e-06","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"F03","retrospective_single_imputation","residual_quantile_0.01","-37.5502177693486","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F03","retrospective_single_imputation","residual_quantile_0.05","-25.9196275400267","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F03","retrospective_single_imputation","residual_quantile_0.5","-0.0240088523552694","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F03","retrospective_single_imputation","residual_quantile_0.95","26.308835580921","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F03","retrospective_single_imputation","residual_quantile_0.99","36.9803671988389","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F03","retrospective_single_imputation","max_leverage","0.00709219858155889","Report leverage; retain records",TRUE
+"F03","retrospective_single_imputation","max_Cooks_distance","0.00625210746905872","Report influence; no automatic deletion",TRUE
+"F03","retrospective_single_imputation","min_cell_n","141","Small/empty factorial cells constrain inference",TRUE
+"F03","retrospective_single_imputation","residual_group_variance_ratio","1.29337727069057","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"F04","retrospective_single_imputation","residual_skewness","-0.0529533091146518","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"F04","retrospective_single_imputation","residual_excess_kurtosis","-0.0975830682430332","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"F04","retrospective_single_imputation","Shapiro_p","1.98247017122592e-05","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"F04","retrospective_single_imputation","residual_quantile_0.01","-37.2764652521863","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F04","retrospective_single_imputation","residual_quantile_0.05","-25.7012232092895","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F04","retrospective_single_imputation","residual_quantile_0.5","-0.0911652521862753","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F04","retrospective_single_imputation","residual_quantile_0.95","26.0853347478137","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F04","retrospective_single_imputation","residual_quantile_0.99","35.5200347478137","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F04","retrospective_single_imputation","max_leverage","0.200000000000027","Report leverage; retain records",TRUE
+"F04","retrospective_single_imputation","max_Cooks_distance","0.0381161704740943","Report influence; no automatic deletion",TRUE
+"F04","retrospective_single_imputation","min_cell_n","5","Small/empty factorial cells constrain inference",TRUE
+"F04","retrospective_single_imputation","residual_group_variance_ratio","2.06384116369702","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"F05","retrospective_single_imputation","residual_skewness","-0.055972477921529","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"F05","retrospective_single_imputation","residual_excess_kurtosis","-0.064122357876645","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"F05","retrospective_single_imputation","Shapiro_p","0.00620165182409324","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"F05","retrospective_single_imputation","residual_quantile_0.01","-35.2575582711357","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F05","retrospective_single_imputation","residual_quantile_0.05","-24.7501641857474","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F05","retrospective_single_imputation","residual_quantile_0.5","0.019835814252575","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F05","retrospective_single_imputation","residual_quantile_0.95","24.9944240473549","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F05","retrospective_single_imputation","residual_quantile_0.99","33.6636249685091","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F05","retrospective_single_imputation","max_leverage","9.99700089972731e-05","Report leverage; retain records",TRUE
+"F05","retrospective_single_imputation","max_Cooks_distance","0.000272602227504672","Report influence; no automatic deletion",TRUE
+"F05","retrospective_single_imputation","min_cell_n","10003","Small/empty factorial cells constrain inference",TRUE
+"F05","retrospective_single_imputation","residual_group_variance_ratio","1.03580378937432","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"S01","retrospective_single_imputation","residual_skewness","-0.0553010211580836","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"S01","retrospective_single_imputation","residual_excess_kurtosis","-0.0988978581564957","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"S01","retrospective_single_imputation","Shapiro_p","5.55337775066983e-06","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"S01","retrospective_single_imputation","residual_quantile_0.01","-37.4148793427355","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S01","retrospective_single_imputation","residual_quantile_0.05","-25.8364557491202","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S01","retrospective_single_imputation","residual_quantile_0.5","-0.0333593122124267","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S01","retrospective_single_imputation","residual_quantile_0.95","26.2506732336522","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S01","retrospective_single_imputation","residual_quantile_0.99","36.194798388177","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S01","retrospective_single_imputation","max_leverage","0.00189012475519978","Report leverage; retain records",TRUE
+"S01","retrospective_single_imputation","max_Cooks_distance","0.0012585132236353","Report influence; no automatic deletion",TRUE
+"S01","retrospective_single_imputation","min_cell_n","10031","Small/empty factorial cells constrain inference",TRUE
+"S01","retrospective_single_imputation","residual_group_variance_ratio","1.02336314828218","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"S01","retrospective_single_imputation","max_abs_fitted_bin_residual_mean","0.485749821534848","Fitted-decile residual means assess departures from mean specification; no normality or linearity guarantee",TRUE
+"S01","retrospective_single_imputation","fitted_bin_residual_sd_ratio","1.03080778349019","Fitted-decile spread ratio assesses nonconstant residual variation",TRUE
+"S02","retrospective_single_imputation","residual_skewness","-0.0509701992691501","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"S02","retrospective_single_imputation","residual_excess_kurtosis","-0.0996977407107318","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"S02","retrospective_single_imputation","Shapiro_p","5.71783299575965e-05","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"S02","retrospective_single_imputation","residual_quantile_0.01","-37.0166326731734","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S02","retrospective_single_imputation","residual_quantile_0.05","-25.6837969368625","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S02","retrospective_single_imputation","residual_quantile_0.5","-0.0475732446377468","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S02","retrospective_single_imputation","residual_quantile_0.95","26.1123521238069","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S02","retrospective_single_imputation","residual_quantile_0.99","35.5740183265149","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S02","retrospective_single_imputation","max_leverage","0.00342104044199111","Report leverage; retain records",TRUE
+"S02","retrospective_single_imputation","max_Cooks_distance","0.00166624507115116","Report influence; no automatic deletion",TRUE
+"S02","retrospective_single_imputation","min_cell_n","40248","Small/empty factorial cells constrain inference",TRUE
+"S02","retrospective_single_imputation","max_abs_fitted_bin_residual_mean","0.149476263750661","Fitted-decile residual means assess departures from mean specification; no normality or linearity guarantee",TRUE
+"S02","retrospective_single_imputation","fitted_bin_residual_sd_ratio","1.06401571134163","Fitted-decile spread ratio assesses nonconstant residual variation",TRUE
+"M01","iqr_exclusion_sensitivity","Hedges_g_auxiliary","0.0193544554712521","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M01","iqr_exclusion_sensitivity","variance_ratio","1.0204418120902","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M01","iqr_exclusion_sensitivity","shape_Private","0.028465;-0.2664","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M01","iqr_exclusion_sensitivity","shape_Public","0.022671;-0.25795","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M02","iqr_exclusion_sensitivity","Hedges_g_auxiliary","0.00350148764638495","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M02","iqr_exclusion_sensitivity","variance_ratio","1.00380513991952","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M02","iqr_exclusion_sensitivity","shape_Female","0.01511;-0.25706","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M02","iqr_exclusion_sensitivity","shape_Male","0.027765;-0.27243","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M03","iqr_exclusion_sensitivity","Hedges_g_auxiliary","0.615415048212204","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M03","iqr_exclusion_sensitivity","variance_ratio","1.0424974511062","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M03","iqr_exclusion_sensitivity","shape_High","-0.19747;-0.49405","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M03","iqr_exclusion_sensitivity","shape_Low","0.0014269;-0.35943","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M04","iqr_exclusion_sensitivity","Hedges_g_auxiliary","-0.474688308906973","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M04","iqr_exclusion_sensitivity","variance_ratio","1.2059360731019","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M04","iqr_exclusion_sensitivity","shape_Fail","0.36464;-0.16982","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M04","iqr_exclusion_sensitivity","shape_Pass","0.19613;-0.47971","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M05","iqr_exclusion_sensitivity","Hedges_g_auxiliary","-0.337707466876318","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M05","iqr_exclusion_sensitivity","variance_ratio","1.11829997157612","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M05","iqr_exclusion_sensitivity","shape_Fail","0.076352;-0.22045","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M05","iqr_exclusion_sensitivity","shape_Pass","0.059516;-0.25024","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M06","iqr_exclusion_sensitivity","Hedges_g_auxiliary","-0.00457976541556123","Auxiliary standardized effect; primary uncertainty is raw-unit Welch CI",TRUE
+"M06","iqr_exclusion_sensitivity","variance_ratio","1.00266250801437","Welch does not require equal variances; large n supports approximation, not independence",TRUE
+"M06","iqr_exclusion_sensitivity","shape_High School","0.017543;-0.27505","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"M06","iqr_exclusion_sensitivity","shape_Undergraduate","0.021678;-0.26652","Skewness; excess kurtosis; bounded/clipped or count outcomes need caution",TRUE
+"P01","iqr_exclusion_sensitivity","minimum_expected","1804.16698966408","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"P01","iqr_exclusion_sensitivity","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"P01","iqr_exclusion_sensitivity","Fail_rate_Rural","0.233512030918838","Wilson 95% CI [0.22438242, 0.24289677]; n=8021",TRUE
+"P01","iqr_exclusion_sensitivity","Fail_rate_Suburban","0.225149700598802","Wilson 95% CI [0.21835351, 0.23209461]; n=14195",TRUE
+"P01","iqr_exclusion_sensitivity","Fail_rate_Urban","0.220940550133097","Wilson 95% CI [0.21494485, 0.22705512]; n=18032",TRUE
+"P02","iqr_exclusion_sensitivity","minimum_expected","759.814997018485","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"P02","iqr_exclusion_sensitivity","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"P02","iqr_exclusion_sensitivity","Fail_rate_1","0.22362354217521","Wilson 95% CI [0.21939935, 0.22790532]; n=36870",TRUE
+"P02","iqr_exclusion_sensitivity","Fail_rate_0","0.239194789816459","Wilson 95% CI [0.22511047, 0.25387162]; n=3378",TRUE
+"P03","iqr_exclusion_sensitivity","minimum_expected","9100.47528","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"P03","iqr_exclusion_sensitivity","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"P03","iqr_exclusion_sensitivity","Fail_rate_High School","0.226904538760209","Wilson 95% CI [0.22356393, 0.23028026]; n=59752",TRUE
+"P03","iqr_exclusion_sensitivity","Fail_rate_Undergraduate","0.22493043132578","Wilson 95% CI [0.22087764, 0.22903573]; n=40248",TRUE
+"C01","iqr_exclusion_sensitivity","minimum_expected","766.406479825084","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C01","iqr_exclusion_sensitivity","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C02","iqr_exclusion_sensitivity","minimum_expected","910.96824686941","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C02","iqr_exclusion_sensitivity","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C03","iqr_exclusion_sensitivity","minimum_expected","1606.50839793282","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C03","iqr_exclusion_sensitivity","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C04","iqr_exclusion_sensitivity","minimum_expected","1822.16142417015","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C04","iqr_exclusion_sensitivity","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C05","iqr_exclusion_sensitivity","minimum_expected","1273.82216831498","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C05","iqr_exclusion_sensitivity","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C06","iqr_exclusion_sensitivity","minimum_expected","9100.47528","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C06","iqr_exclusion_sensitivity","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"C07","iqr_exclusion_sensitivity","minimum_expected","5183.13744","Expected-cell adequacy: none below 1 and at most 20% below 5",TRUE
+"C07","iqr_exclusion_sensitivity","fraction_expected_below_5","0","Monte Carlo used if inadequacy criterion holds; seed 303",TRUE
+"L01","iqr_exclusion_sensitivity","residual_skewness","0.836629658091401","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"L01","iqr_exclusion_sensitivity","residual_excess_kurtosis","0.110393414301297","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"L01","iqr_exclusion_sensitivity","Shapiro_p","6.49935752348704e-43","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"L01","iqr_exclusion_sensitivity","residual_quantile_0.01","-12.2487639942289","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L01","iqr_exclusion_sensitivity","residual_quantile_0.05","-11.4680193396225","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L01","iqr_exclusion_sensitivity","residual_quantile_0.5","-1.84201067088236","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L01","iqr_exclusion_sensitivity","residual_quantile_0.95","18.2867020726868","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L01","iqr_exclusion_sensitivity","residual_quantile_0.99","25.2111500412201","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L01","iqr_exclusion_sensitivity","max_leverage","0.000250000000000003","Report leverage; retain records",TRUE
+"L01","iqr_exclusion_sensitivity","max_Cooks_distance","0.000619879816538467","Report influence; no automatic deletion",TRUE
+"L01","iqr_exclusion_sensitivity","min_cell_n","4000","Small/empty factorial cells constrain inference",TRUE
+"L01","iqr_exclusion_sensitivity","residual_group_variance_ratio","1.02117045352785","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"L02","iqr_exclusion_sensitivity","residual_skewness","1.13440371839421","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"L02","iqr_exclusion_sensitivity","residual_excess_kurtosis","1.23642203691234","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"L02","iqr_exclusion_sensitivity","Shapiro_p","9.47008875012519e-48","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"L02","iqr_exclusion_sensitivity","residual_quantile_0.01","-1.18171378091873","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L02","iqr_exclusion_sensitivity","residual_quantile_0.05","-1.10254946338614","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L02","iqr_exclusion_sensitivity","residual_quantile_0.5","-0.172549463386142","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L02","iqr_exclusion_sensitivity","residual_quantile_0.95","1.88688619428889","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L02","iqr_exclusion_sensitivity","residual_quantile_0.99","2.92688619428889","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L02","iqr_exclusion_sensitivity","max_leverage","0.000252397778899718","Report leverage; retain records",TRUE
+"L02","iqr_exclusion_sensitivity","max_Cooks_distance","0.00114426238250116","Report influence; no automatic deletion",TRUE
+"L02","iqr_exclusion_sensitivity","min_cell_n","3962","Small/empty factorial cells constrain inference",TRUE
+"L02","iqr_exclusion_sensitivity","residual_group_variance_ratio","1.05285246839858","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"L03","iqr_exclusion_sensitivity","residual_skewness","0.831111169408863","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"L03","iqr_exclusion_sensitivity","residual_excess_kurtosis","0.0814555900391896","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"L03","iqr_exclusion_sensitivity","Shapiro_p","6.81740649450346e-43","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"L03","iqr_exclusion_sensitivity","residual_quantile_0.01","-12.3422942455672","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L03","iqr_exclusion_sensitivity","residual_quantile_0.05","-11.5296082731124","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L03","iqr_exclusion_sensitivity","residual_quantile_0.5","-1.85229424556721","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L03","iqr_exclusion_sensitivity","residual_quantile_0.95","18.5071692574608","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L03","iqr_exclusion_sensitivity","residual_quantile_0.99","25.4403917268876","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L03","iqr_exclusion_sensitivity","max_leverage","0.000123977188197308","Report leverage; retain records",TRUE
+"L03","iqr_exclusion_sensitivity","max_Cooks_distance","0.000443595474648828","Report influence; no automatic deletion",TRUE
+"L03","iqr_exclusion_sensitivity","min_cell_n","8066","Small/empty factorial cells constrain inference",TRUE
+"L03","iqr_exclusion_sensitivity","residual_group_variance_ratio","1.00647322547625","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"L04","iqr_exclusion_sensitivity","residual_skewness","0.826805989161248","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"L04","iqr_exclusion_sensitivity","residual_excess_kurtosis","0.0633309657742251","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"L04","iqr_exclusion_sensitivity","Shapiro_p","4.45593022188765e-43","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"L04","iqr_exclusion_sensitivity","residual_quantile_0.01","-12.348743296166","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L04","iqr_exclusion_sensitivity","residual_quantile_0.05","-11.548743296166","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L04","iqr_exclusion_sensitivity","residual_quantile_0.5","-1.8637209849172","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L04","iqr_exclusion_sensitivity","residual_quantile_0.95","18.4762790150828","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L04","iqr_exclusion_sensitivity","residual_quantile_0.99","25.4062790150828","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"L04","iqr_exclusion_sensitivity","max_leverage","2.49444984908657e-05","Report leverage; retain records",TRUE
+"L04","iqr_exclusion_sensitivity","max_Cooks_distance","0.000134658691853773","Report influence; no automatic deletion",TRUE
+"L04","iqr_exclusion_sensitivity","min_cell_n","40089","Small/empty factorial cells constrain inference",TRUE
+"L04","iqr_exclusion_sensitivity","residual_group_variance_ratio","1.00308955244436","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"A01","iqr_exclusion_sensitivity","residual_skewness","0.0146231471699638","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"A01","iqr_exclusion_sensitivity","residual_excess_kurtosis","-0.217694216574415","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"A01","iqr_exclusion_sensitivity","Shapiro_p","0.000346760372412156","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"A01","iqr_exclusion_sensitivity","residual_quantile_0.01","-33.7007441078776","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A01","iqr_exclusion_sensitivity","residual_quantile_0.05","-24.3424798467959","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A01","iqr_exclusion_sensitivity","residual_quantile_0.5","-0.123823734903763","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A01","iqr_exclusion_sensitivity","residual_quantile_0.95","24.8006558921224","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A01","iqr_exclusion_sensitivity","residual_quantile_0.99","33.2816111751034","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A01","iqr_exclusion_sensitivity","max_leverage","0.000101040719409957","Report leverage; retain records",TRUE
+"A01","iqr_exclusion_sensitivity","max_Cooks_distance","0.00038682609654136","Report influence; no automatic deletion",TRUE
+"A01","iqr_exclusion_sensitivity","min_cell_n","9897","Small/empty factorial cells constrain inference",TRUE
+"A01","iqr_exclusion_sensitivity","residual_group_variance_ratio","1.03997705019653","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"A02","iqr_exclusion_sensitivity","residual_skewness","0.0221945136749494","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"A02","iqr_exclusion_sensitivity","residual_excess_kurtosis","-0.262857630295231","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"A02","iqr_exclusion_sensitivity","Shapiro_p","6.28532149876409e-08","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"A02","iqr_exclusion_sensitivity","residual_quantile_0.01","-35.6723813951326","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A02","iqr_exclusion_sensitivity","residual_quantile_0.05","-25.620139354147","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A02","iqr_exclusion_sensitivity","residual_quantile_0.5","-0.132489688459837","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A02","iqr_exclusion_sensitivity","residual_quantile_0.95","26.2069456367415","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A02","iqr_exclusion_sensitivity","residual_quantile_0.99","37.5139103115401","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A02","iqr_exclusion_sensitivity","max_leverage","0.000520833333333481","Report leverage; retain records",TRUE
+"A02","iqr_exclusion_sensitivity","max_Cooks_distance","0.000724914974939478","Report influence; no automatic deletion",TRUE
+"A02","iqr_exclusion_sensitivity","min_cell_n","1920","Small/empty factorial cells constrain inference",TRUE
+"A02","iqr_exclusion_sensitivity","residual_group_variance_ratio","1.03929406684342","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"A03","iqr_exclusion_sensitivity","residual_skewness","-0.0841285797432122","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"A03","iqr_exclusion_sensitivity","residual_excess_kurtosis","-0.442353377641403","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"A03","iqr_exclusion_sensitivity","Shapiro_p","1.12890253524358e-15","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"A03","iqr_exclusion_sensitivity","residual_quantile_0.01","-18.0481996890271","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A03","iqr_exclusion_sensitivity","residual_quantile_0.05","-13.129905309287","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A03","iqr_exclusion_sensitivity","residual_quantile_0.5","0.060552383044134","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A03","iqr_exclusion_sensitivity","residual_quantile_0.95","13.4305523830441","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A03","iqr_exclusion_sensitivity","residual_quantile_0.99","15.3375011008367","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A03","iqr_exclusion_sensitivity","max_leverage","0.000110083663584329","Report leverage; retain records",TRUE
+"A03","iqr_exclusion_sensitivity","max_Cooks_distance","0.00028850151101753","Report influence; no automatic deletion",TRUE
+"A03","iqr_exclusion_sensitivity","min_cell_n","9084","Small/empty factorial cells constrain inference",TRUE
+"A03","iqr_exclusion_sensitivity","residual_group_variance_ratio","1.0312362604763","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"A04","iqr_exclusion_sensitivity","residual_skewness","0.0224925423519626","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"A04","iqr_exclusion_sensitivity","residual_excess_kurtosis","-0.267229609206362","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"A04","iqr_exclusion_sensitivity","Shapiro_p","1.41717750914978e-07","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"A04","iqr_exclusion_sensitivity","residual_quantile_0.01","-35.6937364024263","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A04","iqr_exclusion_sensitivity","residual_quantile_0.05","-25.6084718059021","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A04","iqr_exclusion_sensitivity","residual_quantile_0.5","-0.127689196108559","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A04","iqr_exclusion_sensitivity","residual_quantile_0.95","26.2255281940979","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A04","iqr_exclusion_sensitivity","residual_quantile_0.99","37.476907075615","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"A04","iqr_exclusion_sensitivity","max_leverage","0.0012515644555697","Report leverage; retain records",TRUE
+"A04","iqr_exclusion_sensitivity","max_Cooks_distance","0.00286672967243241","Report influence; no automatic deletion",TRUE
+"A04","iqr_exclusion_sensitivity","min_cell_n","799","Small/empty factorial cells constrain inference",TRUE
+"A04","iqr_exclusion_sensitivity","residual_group_variance_ratio","1.03365505098104","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"F01","iqr_exclusion_sensitivity","residual_skewness","0.0148018248729939","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"F01","iqr_exclusion_sensitivity","residual_excess_kurtosis","-0.217605184160004","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"F01","iqr_exclusion_sensitivity","Shapiro_p","0.000373670683023622","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"F01","iqr_exclusion_sensitivity","residual_quantile_0.01","-33.6448777412798","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F01","iqr_exclusion_sensitivity","residual_quantile_0.05","-24.3408137442948","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F01","iqr_exclusion_sensitivity","residual_quantile_0.5","-0.139910746162053","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F01","iqr_exclusion_sensitivity","residual_quantile_0.95","24.8027405697498","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F01","iqr_exclusion_sensitivity","residual_quantile_0.99","33.3113086542114","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F01","iqr_exclusion_sensitivity","max_leverage","0.00102669404517448","Report leverage; retain records",TRUE
+"F01","iqr_exclusion_sensitivity","max_Cooks_distance","0.00134334322851909","Report influence; no automatic deletion",TRUE
+"F01","iqr_exclusion_sensitivity","min_cell_n","974","Small/empty factorial cells constrain inference",TRUE
+"F01","iqr_exclusion_sensitivity","residual_group_variance_ratio","1.08943399242541","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"F02","iqr_exclusion_sensitivity","residual_skewness","0.0208100729665492","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"F02","iqr_exclusion_sensitivity","residual_excess_kurtosis","-0.258141561716746","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"F02","iqr_exclusion_sensitivity","Shapiro_p","5.64345890964389e-06","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"F02","iqr_exclusion_sensitivity","residual_quantile_0.01","-35.5678401666375","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F02","iqr_exclusion_sensitivity","residual_quantile_0.05","-25.4658701733049","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F02","iqr_exclusion_sensitivity","residual_quantile_0.5","-0.0929345904537555","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F02","iqr_exclusion_sensitivity","residual_quantile_0.95","26.0756728002215","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F02","iqr_exclusion_sensitivity","residual_quantile_0.99","35.8380406790872","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F02","iqr_exclusion_sensitivity","max_leverage","0.00128040973111383","Report leverage; retain records",TRUE
+"F02","iqr_exclusion_sensitivity","max_Cooks_distance","0.000674386381260115","Report influence; no automatic deletion",TRUE
+"F02","iqr_exclusion_sensitivity","min_cell_n","781","Small/empty factorial cells constrain inference",TRUE
+"F02","iqr_exclusion_sensitivity","residual_group_variance_ratio","1.10631690317395","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"F03","iqr_exclusion_sensitivity","residual_skewness","0.0252656395974292","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"F03","iqr_exclusion_sensitivity","residual_excess_kurtosis","-0.260719218639266","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"F03","iqr_exclusion_sensitivity","Shapiro_p","3.0964351947595e-06","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"F03","iqr_exclusion_sensitivity","residual_quantile_0.01","-35.4971420152891","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F03","iqr_exclusion_sensitivity","residual_quantile_0.05","-25.4530861503813","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F03","iqr_exclusion_sensitivity","residual_quantile_0.5","-0.135235409836106","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F03","iqr_exclusion_sensitivity","residual_quantile_0.95","26.0836535137974","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F03","iqr_exclusion_sensitivity","residual_quantile_0.99","36.4004710847496","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F03","iqr_exclusion_sensitivity","max_leverage","0.00127064803049544","Report leverage; retain records",TRUE
+"F03","iqr_exclusion_sensitivity","max_Cooks_distance","0.000955065923780511","Report influence; no automatic deletion",TRUE
+"F03","iqr_exclusion_sensitivity","min_cell_n","787","Small/empty factorial cells constrain inference",TRUE
+"F03","iqr_exclusion_sensitivity","residual_group_variance_ratio","1.08310552789743","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"F04","iqr_exclusion_sensitivity","residual_skewness","0.0318243936120971","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"F04","iqr_exclusion_sensitivity","residual_excess_kurtosis","-0.253296794329104","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"F04","iqr_exclusion_sensitivity","Shapiro_p","7.40221858620015e-06","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"F04","iqr_exclusion_sensitivity","residual_quantile_0.01","-35.2773164420485","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F04","iqr_exclusion_sensitivity","residual_quantile_0.05","-25.3409164420485","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F04","iqr_exclusion_sensitivity","residual_quantile_0.5","-0.160916442048495","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F04","iqr_exclusion_sensitivity","residual_quantile_0.95","26.0290835579515","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F04","iqr_exclusion_sensitivity","residual_quantile_0.99","36.1464964907875","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F04","iqr_exclusion_sensitivity","max_leverage","0.00298507462686637","Report leverage; retain records",TRUE
+"F04","iqr_exclusion_sensitivity","max_Cooks_distance","0.00253468733521056","Report influence; no automatic deletion",TRUE
+"F04","iqr_exclusion_sensitivity","min_cell_n","335","Small/empty factorial cells constrain inference",TRUE
+"F04","iqr_exclusion_sensitivity","residual_group_variance_ratio","1.17187487196662","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"F05","iqr_exclusion_sensitivity","residual_skewness","0.0125180107530897","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"F05","iqr_exclusion_sensitivity","residual_excess_kurtosis","-0.208176870090088","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"F05","iqr_exclusion_sensitivity","Shapiro_p","0.00223158362822438","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"F05","iqr_exclusion_sensitivity","residual_quantile_0.01","-33.6015889285833","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F05","iqr_exclusion_sensitivity","residual_quantile_0.05","-24.4076047172525","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F05","iqr_exclusion_sensitivity","residual_quantile_0.5","-0.0777766463002757","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F05","iqr_exclusion_sensitivity","residual_quantile_0.95","24.8577406295206","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F05","iqr_exclusion_sensitivity","residual_quantile_0.99","33.4559499652116","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"F05","iqr_exclusion_sensitivity","max_leverage","0.000101030511214389","Report leverage; retain records",TRUE
+"F05","iqr_exclusion_sensitivity","max_Cooks_distance","0.000192837287274762","Report influence; no automatic deletion",TRUE
+"F05","iqr_exclusion_sensitivity","min_cell_n","9898","Small/empty factorial cells constrain inference",TRUE
+"F05","iqr_exclusion_sensitivity","residual_group_variance_ratio","1.0400357577434","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"S01","iqr_exclusion_sensitivity","residual_skewness","0.0258559931760342","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"S01","iqr_exclusion_sensitivity","residual_excess_kurtosis","-0.258822882772467","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"S01","iqr_exclusion_sensitivity","Shapiro_p","4.82056489781015e-06","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"S01","iqr_exclusion_sensitivity","residual_quantile_0.01","-35.4682766462209","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S01","iqr_exclusion_sensitivity","residual_quantile_0.05","-25.4628117316925","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S01","iqr_exclusion_sensitivity","residual_quantile_0.5","-0.128926561874481","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S01","iqr_exclusion_sensitivity","residual_quantile_0.95","26.0194149929249","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S01","iqr_exclusion_sensitivity","residual_quantile_0.99","36.0066863597413","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S01","iqr_exclusion_sensitivity","max_leverage","0.00105899199688812","Report leverage; retain records",TRUE
+"S01","iqr_exclusion_sensitivity","max_Cooks_distance","0.00100182368066661","Report influence; no automatic deletion",TRUE
+"S01","iqr_exclusion_sensitivity","min_cell_n","8976","Small/empty factorial cells constrain inference",TRUE
+"S01","iqr_exclusion_sensitivity","residual_group_variance_ratio","1.02363834113396","Descriptive heteroscedasticity magnitude for this model's own cells; use Welch/HC3 sensitivity, not unrelated Levene tests",TRUE
+"S01","iqr_exclusion_sensitivity","max_abs_fitted_bin_residual_mean","0.295160779172981","Fitted-decile residual means assess departures from mean specification; no normality or linearity guarantee",TRUE
+"S01","iqr_exclusion_sensitivity","fitted_bin_residual_sd_ratio","1.032498431051","Fitted-decile spread ratio assesses nonconstant residual variation",TRUE
+"S02","iqr_exclusion_sensitivity","residual_skewness","0.0323243815990997","Bounded/clipped synthetic values; shape diagnostics do not establish independence",TRUE
+"S02","iqr_exclusion_sensitivity","residual_excess_kurtosis","-0.253458556616285","Assess with residual quantiles; large-n tests detect tiny deviations",TRUE
+"S02","iqr_exclusion_sensitivity","Shapiro_p","7.13134818020316e-06","Deterministic maximum 5000 residual subsample; not proof of normality; n= 5000",TRUE
+"S02","iqr_exclusion_sensitivity","residual_quantile_0.01","-35.2005732704718","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S02","iqr_exclusion_sensitivity","residual_quantile_0.05","-25.3308286551887","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S02","iqr_exclusion_sensitivity","residual_quantile_0.5","-0.172830459825775","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S02","iqr_exclusion_sensitivity","residual_quantile_0.95","26.013739976227","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S02","iqr_exclusion_sensitivity","residual_quantile_0.99","36.0169996343421","Residual in outcome units (absolute deviation units for Levene)",TRUE
+"S02","iqr_exclusion_sensitivity","max_leverage","0.00117682999151699","Report leverage; retain records",TRUE
+"S02","iqr_exclusion_sensitivity","max_Cooks_distance","0.00207134300789286","Report influence; no automatic deletion",TRUE
+"S02","iqr_exclusion_sensitivity","min_cell_n","35737","Small/empty factorial cells constrain inference",TRUE
+"S02","iqr_exclusion_sensitivity","max_abs_fitted_bin_residual_mean","0.463078415263333","Fitted-decile residual means assess departures from mean specification; no normality or linearity guarantee",TRUE
+"S02","iqr_exclusion_sensitivity","fitted_bin_residual_sd_ratio","1.0277046858772","Fitted-decile spread ratio assesses nonconstant residual variation",TRUE

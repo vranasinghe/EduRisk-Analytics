@@ -1,0 +1,7 @@
+"source","policy","chosen","low","high","synthetic","simulated_costs"
+"bayes","youden",0.15,0.15,0.23,TRUE,TRUE
+"bayes","min_cost",0.12,0.08,0.15,TRUE,TRUE
+"classical","youden",0.16,0.15,0.23,TRUE,TRUE
+"classical","min_cost",0.12,0.07,0.15,TRUE,TRUE
+"phase4","youden",0.18,0.17,0.23,TRUE,TRUE
+"phase4","min_cost",0.12,0.08,0.17,TRUE,TRUE

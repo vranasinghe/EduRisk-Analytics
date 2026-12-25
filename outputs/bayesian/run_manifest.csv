@@ -1,0 +1,2 @@
+"phase","mode","sample","unused_training","validation","test_rows_used","tests","passed","failed","skipped","rstanarm","stan","elapsed_seconds","finished_utc","synthetic"
+8,"smoke",10000,18173,6036,0,37,37,0,0,"2.32.2","2.39.0",117.955827951431,"2026-12-25 13:42:44 UTC",TRUE

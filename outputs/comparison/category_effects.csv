@@ -1,0 +1,89 @@
+"kind","input","category","compared_with","estimate","conf_low","conf_high","synthetic"
+"regression","gender","Female","Male",-0.0145108677789929,-0.23874046655672,0.209718730998735,TRUE
+"regression","gender","Other","Male",-0.664399155851531,-1.46228078653045,0.133482474827391,TRUE
+"regression","school_type","Charter","Public",-0.00956651489945108,-0.398720418654028,0.379587388855126,TRUE
+"regression","school_type","Private","Public",0.221287793157705,-0.0174140953987968,0.459989681714207,TRUE
+"regression","family_income","High","Middle",0.27899155430146,-0.133256706319707,0.691239814922628,TRUE
+"regression","family_income","Low","Middle",0.136777369382981,-0.187693765209526,0.461248503975488,TRUE
+"regression","family_income","Lower-Middle","Middle",-0.080346493419461,-0.379706243542786,0.219013256703864,TRUE
+"regression","family_income","Upper-Middle","Middle",0.434300803006996,0.0827682992383249,0.785833306775667,TRUE
+"regression","parent_education","Not recorded","High School",0.259767734245089,-0.218540605489627,0.738076073979805,TRUE
+"regression","parent_education","Associate","High School",-0.203464933368374,-0.532765270660716,0.125835403923967,TRUE
+"regression","parent_education","Bachelor","High School",-0.13594037239776,-0.431437873256908,0.159557128461389,TRUE
+"regression","parent_education","Doctorate","High School",-0.0894512005694604,-0.635450518276943,0.456548117138023,TRUE
+"regression","parent_education","Master","High School",0.03645641401121,-0.326780317558473,0.399693145580893,TRUE
+"regression","urban_rural","Rural","Urban",-0.0771818066276161,-0.378101141377266,0.223737528122034,TRUE
+"regression","urban_rural","Suburban","Urban",-0.167622121132646,-0.41679545941173,0.0815512171464369,TRUE
+"regression","class_participation","High","Medium",0.238758503268216,-0.0361800204042364,0.513697026940669,TRUE
+"regression","class_participation","Low","Medium",0.210053525004267,-0.0589332066645937,0.479040256673128,TRUE
+"regression","study_consistency","High","Medium",0.237282319664069,-0.0316888019965628,0.5062534413247,TRUE
+"regression","study_consistency","Low","Medium",-0.108366085799828,-0.396694093154788,0.179961921555131,TRUE
+"regression","study_environment","Moderate","Quiet",-0.160051087377345,-0.404059301539909,0.083957126785219,TRUE
+"regression","study_environment","Noisy","Quiet",-0.140813634833898,-0.468246521682093,0.186619252014297,TRUE
+"regression","study_method","Flashcards","Summarizing",-0.21693381158177,-0.564222265541244,0.130354642377704,TRUE
+"regression","study_method","Group Study","Summarizing",-0.216110249322998,-0.569456267192994,0.137235768546999,TRUE
+"regression","study_method","Practice Tests","Summarizing",0.0106870065026941,-0.336204905997671,0.357578919003059,TRUE
+"regression","study_method","Self-Reading","Summarizing",-0.138129968344924,-0.488422207501969,0.21216227081212,TRUE
+"regression","revision_frequency","Daily","Weekly",-0.125685373769611,-0.38200928684093,0.130638539301709,TRUE
+"regression","revision_frequency","Rarely","Weekly",-0.0661689029539574,-0.361664480724542,0.229326674816627,TRUE
+"regression","notes_quality","Not recorded","Average",-0.0926054480802749,-0.49957627077787,0.31436537461732,TRUE
+"regression","notes_quality","Excellent","Average",-0.0459711849103433,-0.34425519076328,0.252312820942593,TRUE
+"regression","notes_quality","Poor","Average",-0.252612381013559,-0.55418307811233,0.0489583160852126,TRUE
+"regression","sleep_quality","Not recorded","Good",0.0485618477158929,-0.418125971129538,0.515249666561324,TRUE
+"regression","sleep_quality","Excellent","Good",0.251861950322879,-0.101241490426781,0.604965391072539,TRUE
+"regression","sleep_quality","Fair","Good",-0.0464544648403679,-0.321388485239929,0.228479555559193,TRUE
+"regression","sleep_quality","Poor","Good",0.164230300065848,-0.192181963928054,0.520642564059749,TRUE
+"regression","break_frequency","Frequently","Occasionally",-0.309608734996689,-0.565479971597335,-0.0537374983960434,TRUE
+"regression","break_frequency","Rarely","Occasionally",-0.108002835984687,-0.401402695488092,0.185397023518718,TRUE
+"regression","motivation_level","High","Medium",0.00809445882141666,-0.247507998978817,0.263696916621651,TRUE
+"regression","motivation_level","Low","Medium",-0.00539733785254988,-0.299763154809094,0.288968479103994,TRUE
+"regression","device_availability","None","Dedicated",-0.233685410540743,-0.878068624873901,0.410697803792416,TRUE
+"regression","device_availability","Shared","Dedicated",-0.0329416454571707,-0.287920732630809,0.222037441716467,TRUE
+"regression","educational_app_usage","High","Moderate",0.14603372968608,-0.153985158870083,0.446052618242244,TRUE
+"regression","educational_app_usage","Low","Moderate",0.0269546889201462,-0.222251026418102,0.276160404258395,TRUE
+"regression","exam_difficulty","Easy","Medium",7.40381975153472,7.13286654019385,7.6747729628756,TRUE
+"regression","exam_difficulty","Hard","Medium",-7.55663315542845,-7.82918778318555,-7.28407852767136,TRUE
+"classification","gender","Female","Male",-0.0196827926679958,-0.0935361124436337,0.0541705271076421,TRUE
+"classification","gender","Other","Male",0.210622792264574,-0.0434208785339506,0.464666463063099,TRUE
+"classification","school_type","Charter","Public",0.0222455968401766,-0.102103967096543,0.146595160776897,TRUE
+"classification","school_type","Private","Public",0.0567112885927501,-0.0223415934223935,0.135764170607894,TRUE
+"classification","family_income","High","Middle",0.0643573330279025,-0.0803693916206786,0.209084057676484,TRUE
+"classification","family_income","Low","Middle",0.0461483869368191,-0.0564528275550724,0.14874960142871,TRUE
+"classification","family_income","Lower-Middle","Middle",0.0920710074325793,-0.00583263734922013,0.189974652214379,TRUE
+"classification","family_income","Upper-Middle","Middle",-0.0358509031315231,-0.156970797128186,0.0852689908651398,TRUE
+"classification","parent_education","Not recorded","High School",0.0748452588198535,-0.08436438913332,0.234054906773027,TRUE
+"classification","parent_education","Associate","High School",0.0693366766699613,-0.0393800336652622,0.178053387005185,TRUE
+"classification","parent_education","Bachelor","High School",0.0357641546744535,-0.0612526771480004,0.132780986496908,TRUE
+"classification","parent_education","Doctorate","High School",0.148067301571923,-0.0310521232432456,0.327186726387091,TRUE
+"classification","parent_education","Master","High School",-0.0181356778695487,-0.13900023925298,0.102728883513882,TRUE
+"classification","urban_rural","Rural","Urban",0.0454908810965022,-0.053151903194819,0.144133665387824,TRUE
+"classification","urban_rural","Suburban","Urban",0.0262004813842228,-0.0558832736699791,0.108284236438425,TRUE
+"classification","class_participation","High","Medium",-0.0476760624341939,-0.13790189626297,0.042549771394582,TRUE
+"classification","class_participation","Low","Medium",0.0131117167967099,-0.075570865616815,0.101794299210235,TRUE
+"classification","study_consistency","High","Medium",-0.0601578237152079,-0.148802567658514,0.0284869202280983,TRUE
+"classification","study_consistency","Low","Medium",0.066324717238985,-0.0283762782885223,0.161025712766492,TRUE
+"classification","study_environment","Moderate","Quiet",-0.021866723470239,-0.10237078476234,0.058637337821862,TRUE
+"classification","study_environment","Noisy","Quiet",0.0612026679511484,-0.0459222882287877,0.168327624131085,TRUE
+"classification","study_method","Flashcards","Summarizing",0.0410606314215234,-0.0744715096670737,0.156592772510121,TRUE
+"classification","study_method","Group Study","Summarizing",0.0901106468024914,-0.0259918534527623,0.206213147057745,TRUE
+"classification","study_method","Practice Tests","Summarizing",0.0584832625566126,-0.0571093583916929,0.174075883504918,TRUE
+"classification","study_method","Self-Reading","Summarizing",0.0595856967172478,-0.0557601471271928,0.174931540561688,TRUE
+"classification","revision_frequency","Daily","Weekly",-0.0372335633703557,-0.121960257481894,0.0474931307411823,TRUE
+"classification","revision_frequency","Rarely","Weekly",0.025686199618325,-0.0705492008331834,0.121921600069833,TRUE
+"classification","notes_quality","Not recorded","Average",0.156085244759895,0.0209488941141977,0.291221595405592,TRUE
+"classification","notes_quality","Excellent","Average",0.0212497789489924,-0.0779643435788588,0.120463901476844,TRUE
+"classification","notes_quality","Poor","Average",0.0458847387619738,-0.0521513373828282,0.143920814906776,TRUE
+"classification","sleep_quality","Not recorded","Good",-0.010080911965554,-0.166140951497403,0.145979127566294,TRUE
+"classification","sleep_quality","Excellent","Good",0.0103782908832835,-0.105593330930187,0.126349912696754,TRUE
+"classification","sleep_quality","Fair","Good",0.030115830092172,-0.0605004458662265,0.12073210605057,TRUE
+"classification","sleep_quality","Poor","Good",-0.0232444799873609,-0.138808857327711,0.0923198973529888,TRUE
+"classification","break_frequency","Frequently","Occasionally",0.0473143929940697,-0.0369962175228036,0.131625003510943,TRUE
+"classification","break_frequency","Rarely","Occasionally",0.0597542304575261,-0.0361083425203552,0.155616803435407,TRUE
+"classification","motivation_level","High","Medium",0.00336372954895615,-0.0810180869579207,0.087745546055833,TRUE
+"classification","motivation_level","Low","Medium",-0.0616229151874709,-0.15857741259381,0.0353315822188686,TRUE
+"classification","device_availability","None","Dedicated",0.178201383090154,-0.02368925153537,0.380092017715678,TRUE
+"classification","device_availability","Shared","Dedicated",0.0241904332374153,-0.0608881958050307,0.109269062279861,TRUE
+"classification","educational_app_usage","High","Moderate",-0.0613983259252678,-0.161310143197678,0.0385134913471426,TRUE
+"classification","educational_app_usage","Low","Moderate",-0.0698057277693397,-0.151407182042663,0.0117957265039835,TRUE
+"classification","exam_difficulty","Easy","Medium",-1.43320329874594,-1.54260425421747,-1.32380234327441,TRUE
+"classification","exam_difficulty","Hard","Medium",1.3705881044603,1.28658757631138,1.45458863260921,TRUE

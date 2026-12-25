@@ -1,0 +1,7 @@
+id,question,who,status,decided_on,evidence
+group_permission,Do all four group members agree that this version is published?,All group members,closed,2026-12-26,Reported by the owner
+course_rules,Do the rules of the module and the university allow students to publish this coursework?,Owner asks the lecturer,closed,2026-12-26,Reported by the owner
+own_part,Which parts did the owner do and which parts did the others do?,All group members,closed,2026-12-26,Reported by the owner
+code_licence,Which licence do the group members choose for the code and texts?,All group members,closed,2026-12-26,Reported by the owner
+data_sharing,May the files made from the data be shared under CC BY-NC-SA 4.0 and only for non-commercial use?,Owner,closed,2026-12-26,The owner agreed in writing
+ai_help,Is the sentence about AI help in docs/contributions.md correct and allowed by the course?,Owner,closed,2026-12-26,Reported by the owner

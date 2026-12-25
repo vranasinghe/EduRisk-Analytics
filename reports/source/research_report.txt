@@ -1,0 +1,180 @@
+# EduRisk Analytics: research report
+
+Predicting exam failure and deciding when an alert is worth its cost. 25 December 2026.
+
+> **All student records are synthetic.** Nothing here shows how real students would do.
+
+This is a new report for a portfolio. It is not the coursework that the project began as. A group of four students did that work; no reliable record shows who did which part. One member made this portfolio version, and AI assistants wrote and checked a large part of it.
+
+## 1. Executive summary
+
+- **Marks can be estimated, but only roughly.** On {{data_test}} test records the typical error is {{marks_rmse}} marks. Guessing the average gives {{marks_baseline}}.
+- **Failing students can be ranked quite well** (ROC AUC {{risk_auc_score}}). Accuracy hides a weakness: at a 50% alert limit the model finds only {{risk_recall}}% of them.
+- **The alert limit matters more than the choice of model.** With assumed costs of 100 units for a missed failure and 15 for a false alert, the cost formula puts the limit at a risk of 13.0%. It finds {{cost_recall.1}}% of failing students instead of {{cost_default.1}}%, but alerts {{cost_recall.2}}% of all students instead of {{cost_default.2}}%.
+- **More complex methods brought little.** Ten inputs work as well as all 36. Principal components are worse. A Bayesian model gives the same predictions, but also shows how sure it is.
+- **The mistakes are not evenly spread.** {{group_low}}% of passing students with low family income get a false alert, against {{group_high}}% with high income.
+- **Nothing here is proven for real students.** No one was alerted or helped, so no benefit and no saving was measured.
+
+| Part of the work | Status |
+|---|---|
+| Data checks and description | Done |
+| Hypothesis tests, exploratory | Done |
+| Models for marks and failure, one test evaluation | Done |
+| PCA comparison | Done |
+| Bayesian model | Done |
+| Alert limits from assumed costs | Done |
+| Mistakes by student group | Done |
+| Trial of support for students | Plan only |
+| Weekly records and early warning | Plan only |
+| Check with real students | Not started |
+
+## 2. Research objectives
+
+1. How well can exam marks and failure be predicted, and how uncertain is one estimate?
+2. Do more inputs or more complex methods help?
+3. From which risk should an alert be raised, if a missed failure costs more than a false alert?
+4. Who gets the false alerts?
+
+## 3. Dataset
+
+The *Student Exam Performance & Success Dataset* (Fatima, Kaggle, CC BY-NC-SA) has {{data_size.1}} records and {{data_size.2}} columns. A program drew every value at random and calculated the marks with a formula. This report uses the {{data_used}} undergraduate records.
+
+- The result is the exam mark, from 0 to 100. A student passes from 50 marks; {{data_fail}}% fail.
+- Repeated records: {{data_repeats.1}}. Missing values: {{data_missing.1}}. They were removed at random by the program, and no record was dropped for that.
+- The records have no dates, so nobody can say when an input would be known.
+- Many ages are unrealistic for a university.
+
+## 4. Methodology
+
+- **Checks first.** Types, ranges, repeated records and missing values were checked before any analysis.
+- **Three parts.** The records were split at random into {{data_split.1}} for training, {{data_split.2}} for validation and {{data_test}} for the test. Missing values, scaling and choice of inputs were learned from training records only.
+- **Fixed plans.** For the models, PCA, the Bayesian model, the alert limits and the group check, the plan and settings were locked before the results were calculated.
+- **One test.** The two final models were scored once on the test records. The same records were later used a second time for the alert limits, and are labelled so. They cannot test a new model any more.
+- **Explored before.** All records were described before the split. The test is therefore internal, not independent.
+
+## 5. Statistical inference
+
+Questions about differences between groups were tested with effect sizes, 95% intervals and Holm's correction for many tests. They were written after a first look at the data, so they are exploratory. {{tests_clear.1}} of {{tests_clear.2}} results are clear after the correction.
+
+| Question | Result | Reading |
+|---|---|---|
+| Hard or easy exam | Marks are {{tests_easy_hard.1}} lower in hard exams ({{tests_easy_hard.2}} to {{tests_easy_hard.3}}) | Clear and large |
+| Exam difficulty overall | Explains {{tests_difficulty.1}}% of the variation in marks | Clear |
+| Practice tests of failing and passing students | Failing students did {{tests_practice.1}} fewer ({{tests_practice.2}} to {{tests_practice.3}}) | Clear, but no proof that practice tests help |
+| Internet access and failure | {{tests_internet}} percentage points lower | Not clear after correction |
+| Private or public school | {{tests_school.1}} marks ({{tests_school.2}} to {{tests_school.3}}) | No clear difference; this does not prove equality |
+
+With this many records even tiny differences can be clear, so the size matters more than the p-value. All of these are links in made-up data, not causes.
+
+## 6. Predictive modelling
+
+Linear regression estimates the mark and logistic regression the risk of failing. Both were compared with simple guesses and with smaller and larger models on the same records.
+
+![Error of thirteen models for marks and failure on the same validation records](../outputs/comparison/figures/models.png)
+
+Figure: errors of all models; further left is better. Ten inputs reach {{ten_marks}} marks and all 36 inputs {{all_marks}}, which is practically the same.
+
+- **A curve was missed.** Adding squared inputs lowers the error to {{curved_error}} marks, mainly because marks stop rising after about three weeks of preparation. This was found after the test had been used, so the better model has no test result and the saved model stays in use.
+- **Category inputs are kept whole in the ten-input model.** The saved marks model splits some of them, which makes it harder to explain without making it better.
+
+## 7. PCA analysis
+
+Principal component analysis replaces related inputs with fewer combined ones. It helps when many inputs say the same thing. Here they do not: the first five components of 11 inputs hold only {{pca_variance}}% of the variance, and holding 95% takes {{pca_needed}} of them. With five components the error of the marks model rises by {{pca_five}}%. PCA was therefore not used in the final models.
+
+## 8. Bayesian analysis
+
+The Bayesian logistic regression used 10,000 training records and the same 36 inputs as a classical model on the same records.
+
+- **Same predictions.** The two risks differ by {{bayes_same.1}} percentage points on average and by {{bayes_same.2}} at most.
+- **The sampler worked.** The largest R-hat is {{bayes_rhat}} (limit 1.01), with {{bayes_sampler.1}} divergences and at least {{bayes_sampler.2}} effective samples.
+- **What it adds.** Each risk comes with an interval. For half of the students it is wider than {{bayes_width.1}} percentage points. For {{bayes_width.2}}% it includes the alert limit, so the model alone cannot settle whether to alert.
+
+![Distribution of the estimated risk for three synthetic students, with the alert limit](../outputs/bayesian/figures/student_risk.png)
+
+Figure: how sure the model is about three synthetic students. The curves show doubt about the risk, not whether the student will pass.
+
+The prior before seeing data was very wide and allowed unrealistic risks. With 10,000 records the data overrule it; in a small study it would need more care.
+
+## 9. Cost-sensitive decisions
+
+A model gives a risk. An alert also needs a view on costs. **These are assumptions, not money:** a missed failure costs 100 units and a false alert 15. An alert is then cheaper from a risk of 15 / 115 = 13.0%.
+
+| On {{data_unused}} records not used for this model | 50% limit | 13.0% limit |
+|---|---|---|
+| Failing students found | {{cost_default.1}}% | {{cost_recall.1}}% |
+| Failing students missed | {{cost_default_mistakes.1}} | {{cost_mistakes.1}} |
+| Passing students alerted | {{cost_default_mistakes.2}} | {{cost_mistakes.2}} |
+| Students alerted | {{cost_default.2}}% | {{cost_recall.2}}% |
+
+![Assumed cost for every alert limit, lowest near the limit from the cost formula](../outputs/decision/figures/cost_by_limit.png)
+
+Figure: assumed cost of every alert limit, on the {{data_split.2}} validation records. The curve is flat near its lowest point, so the exact limit matters less than the assumed costs.
+
+The lower limit is {{cost_less}}% cheaper under these costs, **but only if support always works and costs nothing extra.** It can cost more than the 50% limit if support rarely works or is expensive. In a planning calculation, support must add about {{cost_gain}} marks before the lower limit is better. Only {{cost_precision}}% of its alerts go to students who fail.
+
+## 10. Evaluation
+
+Results of the two final models on the {{data_test}} test records:
+
+| Measure | Result | Simple guess |
+|---|---|---|
+| Typical error of marks (RMSE) | {{marks_rmse}} ({{marks_rmse_range.1}} to {{marks_rmse_range.2}}) | {{marks_baseline}} |
+| Variation in marks explained (R²) | {{marks_r2}}% | 0% |
+| Marks inside the 95% range | {{marks_coverage}}% | |
+| Ranking of risks (ROC AUC) | {{risk_auc_score}} ({{risk_auc_range.1}} to {{risk_auc_range.2}}) | 0.5 |
+| Average precision | {{risk_ap.1}} | {{risk_ap.2}} |
+| Error of the risks (Brier score) | {{risk_brier}} | {{risk_brier_baseline}} |
+| Accuracy at a 50% limit | {{risk_accuracy.1}}% | {{risk_baseline}}% |
+
+![Predicted and observed share of failing students on the test records](../outputs/models/figures/test_calibration.png)
+
+Figure: predicted and observed risk. The points lie close to the line, so the risks are mostly right. High ones are slightly too high (calibration slope {{risk_slope}}; 1 is perfect).
+
+- **One estimate is uncertain.** The 95% range for one student is {{marks_width}} marks wide.
+- **{{marks_outside}} estimates lie outside 0 to 100 marks,** because a straight line does not know the limits.
+- **The calculations were repeated.** A second program, written in Python, calculated the main results again from the raw data. All values agreed.
+
+## 11. Responsible use
+
+An alert may only lead to a person offering support. It must never be used to punish, grade or reject a student.
+
+![False alerts and missed failures by family income](../outputs/groups/figures/income.png)
+
+Figure: mistakes by family income on the validation records.
+
+- **Poorer students get more false alerts.** In this made-up file they fail more often, so more of them pass the alert limit. If groups fail at different rates, correct risks cannot give equal error rates (Chouldechova, 2017).
+- **Deleting background inputs does not fix it.** The model without them is as good (ROC AUC {{group_fewer}}), but passing students with low family income still get false alerts {{group_gap}} percentage points more often than the others.
+- **Small groups cannot be judged.** Rates were shown only for groups with at least 100 failing students, a published minimum (Collins et al., 2016). Unclear does not mean equal.
+
+## 12. Limitations
+
+- **The data are synthetic.** A model that finds the built-in formula again proves little.
+- **The timing is not proven.** Five inputs, such as attendance and practice tests, may be known too late. Without them the ROC AUC falls from {{timing_auc_all}} to {{timing_auc}}, so a real early warning could be clearly worse.
+- **The test is internal** and used up. Nothing is known about other universities, courses or years.
+- **The marks model breaks two assumptions:** the spread of the errors is uneven, and one input has a curved link.
+- **The costs are invented.** Other costs give another limit.
+- **No independent person has checked the work.** The checks were made together with it.
+
+## 13. Future work
+
+These are plans, not results.
+
+- **Trial of support.** No trial has been run. The plan compares weekly practice tests with later support and needs {{trial_size}} students to detect a gain of 3 marks. It follows the CONSORT statement (Hopewell et al., 2025).
+- **Weekly records.** An early warning needs dated records. The methods were tried on simulated weeks with invented settings only, so their results say nothing about students.
+- **Real data.** Before any use: ethical approval, inputs with dates, records of several courses, a new test on later terms, and a check of mistakes by group.
+- **A better marks model** with squared inputs, tested on new records.
+
+## 14. References
+
+- Chouldechova, A. (2017). Fair prediction with disparate impact: A study of bias in recidivism prediction instruments. *Big Data, 5*(2), 153-163. https://doi.org/10.1089/big.2016.0047
+- Collins, G. S., Ogundimu, E. O., & Altman, D. G. (2016). Sample size considerations for the external validation of a multivariable prognostic model: a resampling study. *Statistics in Medicine, 35*(2), 214-226. https://doi.org/10.1002/sim.6787
+- Fatima, M. *Student Exam Performance & Success Dataset*. Kaggle. https://www.kaggle.com/datasets/mobeenfatimah/student-exam-performance-and-success-dataset
+- Goodrich, B., Gabry, J., Ali, I., & Brilleman, S. (2025). *rstanarm: Bayesian applied regression modeling via Stan*. https://mc-stan.org/rstanarm/
+- Hopewell, S., et al. (2025). CONSORT 2025 statement: updated guideline for reporting randomised trials. *BMJ, 389*, e081123.
+- R Core Team (2025). *R: A Language and Environment for Statistical Computing*. https://www.R-project.org/
+
+## Appendix: evidence
+
+Every result in this report was read from a saved file when the report was written. A test fails if a file or a number changes.
+
+{{evidence}}

@@ -1,0 +1,2 @@
+"phase","mode","scenario","train","validation","test","new_tests","passed","failed","skipped","final_test_releases","development_reused","elapsed_seconds","finished_utc","synthetic","next_phase_started"
+4,"smoke","Retrospective synthetic snapshot benchmark",28173,6036,6039,54,54,0,0,1,TRUE,17.2862200737,"2026-12-25 10:39:53 UTC",TRUE,FALSE

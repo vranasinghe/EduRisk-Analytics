@@ -1,0 +1,2 @@
+"records","mean","sd","correlation","failing","low_cut","high_cut","planning_only","synthetic"
+28173,61.9605100628261,15.8515972107586,0.497910897271031,0.224931672168388,64.5366666666667,74.36,TRUE,TRUE

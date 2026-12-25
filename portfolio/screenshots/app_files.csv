@@ -1,0 +1,10 @@
+file,md5
+app.R,eca10f3464b3d9a84af6ecbf8b845d30
+dashboard/data/app_bundle.rds,7a38da0ab5a051d266d9934df0e3c98e
+dashboard/modules/logic.R,43db5893ada112e213847fae802324b2
+dashboard/modules/plots.R,bf524c837cb6cffd95e930d9acb359df
+dashboard/modules/server.R,0c964be5851468644cbd9622a92e403d
+dashboard/modules/ui.R,81fb53d93ffa0400ae47982c41ae9261
+www/app.css,c5ce1e309732aa05e35d8bfd6dfb05e3
+www/app.js,37b89f517bcc56682c830794ec683a2d
+www/icon.svg,a00750812cb3a767c88d4ab58f69dea7

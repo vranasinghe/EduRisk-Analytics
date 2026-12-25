@@ -1,0 +1,16 @@
+"metric","value","synthetic"
+"n",28173,TRUE
+"parameters",25,TRUE
+"max_leverage",0.00412673025888396,TRUE
+"max_cook",0.00134641061047428,TRUE
+"cook_flags",1323,TRUE
+"leverage_flags",768,TRUE
+"heteroscedasticity_LM",136.501995659299,TRUE
+"heteroscedasticity_df",24,TRUE
+"heteroscedasticity_p",1.01844868322676e-17,TRUE
+"reset_F",24.7784931431129,TRUE
+"reset_df1",2,TRUE
+"reset_df2",28146,TRUE
+"reset_p",1.77133092202046e-11,TRUE
+"residual_sd",9.47785119769264,TRUE
+"train_adjusted_r2",0.642501918735302,TRUE

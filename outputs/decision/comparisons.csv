@@ -1,0 +1,6 @@
+"policy","reference","difference_per_1000","low","high","relative","verdict","synthetic","simulated_costs"
+"bayes analytic","bayes default_050",-4842.89880592087,-5263.85296868981,-4419.64040059429,-0.453519530042255,"lower cost",TRUE,TRUE
+"bayes min_cost","bayes analytic",19.2593407802784,-46.2361745446541,84.1977108897815,0.00330033003300323,"no clear difference",TRUE,TRUE
+"bayes youden","bayes analytic",66.5822924118197,-28.0704891872558,165.939855830078,0.0114097123998116,"no clear difference",TRUE,TRUE
+"bayes analytic","bayes alert_all",-5790.18323887085,-6045.52770593738,-5549.43460078138,-0.498047568335108,"lower cost",TRUE,TRUE
+"bayes analytic","classical analytic",-6.60320255323832,-28.6207560666923,11.5556044681671,-0.00113026278609774,"no clear difference",TRUE,TRUE

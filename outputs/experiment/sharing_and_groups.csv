@@ -1,0 +1,8 @@
+"kind","value","effect","analysed","power_if_ignored","tutorial_groups","randomised","planning_only","synthetic"
+"sharing",0,3,662,0.800471970776147,0,780,TRUE,TRUE
+"sharing",0.1,2.7,816,0.713278917122014,0,960,TRUE,TRUE
+"sharing",0.2,2.4,1034,0.611291390180824,0,1218,TRUE,TRUE
+"sharing",0.3,2.1,1348,0.500971564951593,0,1586,TRUE,TRUE
+"tutorial_groups",0.01,3,900,0.677720108653722,36,1100,TRUE,TRUE
+"tutorial_groups",0.05,3,1500,0.443786586275318,60,1800,TRUE,TRUE
+"tutorial_groups",0.1,3,2300,0.309913139929694,92,2750,TRUE,TRUE

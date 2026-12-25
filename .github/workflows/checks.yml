@@ -1,0 +1,62 @@
+# Runs on every push and pull request. The raw data are not in the repository, so checks of the real
+# records are skipped and named; all others run with invented records (see docs/testing.md).
+name: checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-24.04]
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Get the code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up R
+        uses: r-lib/actions/setup-r@1e03434f9fdf4224c0fdecbfa86c12cc9505979a # v2.14.1
+        with:
+          r-version: "4.5.1"
+          # renv.lock names the dated package addresses; the newest ones must not replace them.
+          use-public-rspm: false
+
+      - name: Install system libraries
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libglpk-dev libuv1-dev libxml2-dev
+
+      - name: Reuse installed packages
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            renv/library
+            renv/bootstrap-library
+          key: packages-${{ matrix.os }}-R4.5.1-${{ hashFiles('renv.lock') }}
+
+      - name: Install the recorded packages
+        run: Rscript --vanilla scripts/setup_environment.R
+
+      - name: Check the code without running it
+        run: Rscript --vanilla scripts/check_code.R
+
+      - name: Run the demo with invented records
+        run: Rscript --vanilla scripts/run_demo.R
+
+      - name: Run all tests, including a start of the app
+        run: Rscript --vanilla scripts/run_tests.R --jobs=2 --summary="$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,3 @@
+"n","model","median_change","smallest_change","largest_change","wins","samples","separated","sampler_warnings","helps","near_zero_risk","near_zero_change","synthetic"
+100,"bayes_weak",-0.00612124703943395,-0.363821717625042,0.00422491520230595,177,200,0,0,FALSE,32,-0.349244454143125,TRUE
+100,"bayes_tight",-0.016575572319778,-0.456156044835848,0.035380823100071,127,200,0,0,FALSE,32,-0.374176378582793,TRUE

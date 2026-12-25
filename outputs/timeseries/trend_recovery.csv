@@ -1,0 +1,3 @@
+"model","repeats","failed_fits","students","truth","mean_estimate","spread_of_estimates","spread_expected","average_half_width","coverage","accepted","simulated"
+"mixed",200,1,150,-0.1,-0.0992846696797066,0.0209358529901928,0.0203972527828207,0.0407813084550814,0.944723618090452,TRUE,TRUE
+"ordinary",200,1,150,-0.1,-0.0886043278018656,0.0213910157504475,0.0203972527828207,0.0384807682868686,0.884422110552764,FALSE,TRUE

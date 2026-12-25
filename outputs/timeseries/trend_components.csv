@@ -1,0 +1,10 @@
+"quantity","truth","estimate","low","high","simulated"
+"Change per week",-0.1,-0.0985412742898709,-0.11025812303873,-0.0868244255410122,TRUE
+"Change per semester",-0.1,-0.103142239955716,-0.164425824945528,-0.0418586549659047,TRUE
+"Revision weeks",2.5,2.43731493928904,2.37173172899364,2.50289814958443,TRUE
+"Deadline weeks",1.5,1.49882809386215,1.43723106015366,1.56042512757064,TRUE
+"Holiday week",-3,-2.9231950403349,-3.01098065919917,-2.83540942147064,TRUE
+"SD of students' levels",2,1.985405,,,TRUE
+"SD of students' trends",0.15,0.1455869,,,TRUE
+"SD of weekly noise",2,1.992023,,,TRUE
+"Correlation with the week before",0.4,0.401282830293143,,,TRUE

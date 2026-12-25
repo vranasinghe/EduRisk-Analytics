@@ -1,0 +1,15 @@
+#!/bin/sh
+# Git runs this before every push. It stops the push while a question about publishing is open or a
+# private detail is anywhere in the history. Switch it on once in each copy of the repository:
+#   git config core.hooksPath scripts/hooks
+root=$(git rev-parse --show-toplevel) || exit 1
+r=${RSCRIPT:-$(command -v Rscript)}
+if [ -z "$r" ]; then
+  for f in "/c/Program Files/R"/R-*/bin/Rscript.exe; do [ -x "$f" ] && r=$f; done
+fi
+if ! command -v "$r" > /dev/null 2>&1; then
+  echo "Push stopped: R was not found, so the checks could not run. Set RSCRIPT to its path." >&2
+  exit 1
+fi
+"$r" --vanilla "$root/scripts/check_release.R" >&2 || exit 1
+"$r" --vanilla "$root/scripts/check_repository.R" >&2 || exit 1

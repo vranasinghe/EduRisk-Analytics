@@ -1,0 +1,367 @@
+part,test,data
+foundation,Original CSV loads from portable root,private
+foundation,All 44 columns and normalized types validate,private
+foundation,Undergraduate population is independently verified,private
+foundation,Undergraduate outcomes independently verified,private
+foundation,All original cohort identifiers preserved in order,any
+foundation,Full missingness matches independent Phase 0 blank counts,private
+foundation,Undergraduate categorical blanks now represented as NA,private
+foundation,No missing predictor rows silently removed or imputed,any
+foundation,Whitespace categorical blanks normalized; meaningful None retained,any
+foundation,Unexpected categories rejected,any
+foundation,Literal Unknown and NA are not silently treated as blanks,any
+foundation,Range violations reported without dropping records,any
+foundation,Duplicate identifiers detected,any
+foundation,Duplicate rows detected,any
+foundation,Outcome score rules checked,any
+foundation,Post-exam question consistency checked,any
+foundation,Wrong R storage types flagged,any
+foundation,Missing required input fails clearly,any
+foundation,Missing columns rejected,any
+foundation,Invalid numerical tokens rejected without coercing to NA,any
+foundation,Fractional counts rejected,any
+foundation,Malformed or empty CSV rejected,any
+foundation,Identifier bytes are not silently trimmed,any
+foundation,Invalid cohort values cannot disappear,any
+foundation,Raw data file still has its recorded hash,private
+foundation,Leakage policy covers all 44 variables and approves none yet,any
+foundation,Predictor timing scenario is mandatory,any
+foundation,Preprocessing fit rejects evaluation role,any
+foundation,Training median learned only from supplied training fixture,any
+foundation,Evaluation mutation cannot alter fitted preprocessing,any
+foundation,Missing indicators and categorical missing values are explicit,any
+foundation,Entirely missing training median fails clearly,any
+foundation,Root discovery works from nested directory,any
+foundation,Dependency diagnostics and errors identify missing package,any
+foundation,Schema and leakage exports are complete,any
+foundation,Saved cohort remains non-imputed and source IDs identical,private
+foundation,Missing pattern counts partition both populations,private
+foundation,Quality report contains measured score distribution,private
+exploration,Numerical summaries match independent reference calculations,any
+exploration,Skewness and excess kurtosis definitions match reference moments,any
+exploration,Singleton and empty numeric groups are handled,any
+exploration,All-missing summary retains denominator without infinities,any
+exploration,Constant columns have zero variance and undefined shape,any
+exploration,Unsupported types and nonfinite values fail explicitly,any
+exploration,Small-n moment estimators are deliberately undefined,any
+exploration,All four cohort descriptive tables have correct effective n,private
+exploration,Categorical percentages include missing in the denominator,any
+exploration,Categorical totals partition each cohort without binary assumptions,any
+exploration,Unexpected categories fail categorical and subgroup summaries,any
+exploration,Empty subgroup rates stay undefined,any
+exploration,Subgroup pass rates use subgroup outcome denominators,private
+exploration,Recorded outcomes agree with score threshold and computed percentages,private
+exploration,IQR fences and outlier directions match reference example,any
+exploration,Constant and all-missing outlier groups are safe,any
+exploration,Actual score flags preserve original methodology without deletion,private
+exploration,Correlation matrices are symmetric with valid eligible diagonals,any
+exploration,Constant and all-missing correlations are NA including diagonals,any
+exploration,Insufficient complete pairs are undefined rather than perfect,any
+exploration,Pairwise n and correlations match direct available-case calculations,any
+exploration,Spearman describes rank association independently of Pearson,any
+exploration,Candidate-only views exclude every forbidden role,any
+exploration,Exploratory correlation display does not approve or discard features,any
+exploration,Sampling is deterministic without replacement and restores RNG,private
+exploration,Missingness patterns and complete cases reconcile to Phase 1,private
+exploration,Missing-indicator relationship denominators partition each field,private
+exploration,Display bins use all observed pairs without model fitting,any
+exploration,Exactly twenty figures exist in both publication formats,any
+exploration,Figure files have PNG and PDF signatures,any
+exploration,Plot metadata contains units questions supporting values and limits,any
+exploration,Figure rendering produced no silently discarded-observation warnings,any
+exploration,Exported tables reproduce computed data,private
+exploration,Report includes all figures and measured outcome evidence,any
+exploration,No unauthorized model hypothesis or imputation-fitting calls in EDA modules,any
+exploration,Existing Phase 1 suite remains exactly thirty-eight passing cases,any
+exploration,Non-imputed undergraduate artifact is unchanged by EDA,private
+inference,Frozen registry matches code and records exploratory origin,any
+inference,All registry hypotheses execute in all four scenarios,any
+inference,Primary cohort is byte-identical to non-imputed artifact,private
+inference,Meaningful None category remains observed and never missing,any
+inference,IQR boundary values are retained exactly,any
+inference,Binary codes cannot be deleted by continuous IQR sensitivity,private
+inference,Degenerate tables fail rather than becoming goodness-of-fit tests,any
+inference,Available-case attendance denominator equals Phase 2 observations,any
+inference,Primary analysis never removes IQR flags,any
+inference,Every exclusion is accounted for without silent deletion,any
+inference,Six-field complete sensitivity uses 24182 undergraduates,private
+inference,Welch practice difference CI and p reproduce direct stats call,private
+inference,Mean contrast orientation is consistent with named first group,private
+inference,Female Male historical contrast and all-gender test coexist,any
+inference,Failure rather than pass defines internet risk difference,private
+inference,Wilson interval agrees with uncorrected single proportion score interval,any
+inference,Newcombe difference interval has antisymmetric orientation,any
+inference,Geography remains a three-group omnibus with two df,any
+inference,Expected counts and residuals reproduce independent contingency calculation,private
+inference,Cramer V is bounded and chi-square inversion is numerically valid,any
+inference,Sparse contingency alternative is seeded and restores caller RNG,any
+inference,F inversion handles null boundary and upper tail,any
+inference,Levene equivalent uses median-centred deviations,private
+inference,Difficulty ANOVA matches direct F and partial eta-squared,private
+inference,Tukey differences and simultaneous intervals match stats,private
+inference,Welch posthoc differences agree with named direction and Tukey estimates,any
+inference,Legacy binning is exactly original cut x three semantics,any
+inference,Factorial main-effect tests are order-invariant additive comparisons,private
+inference,HC3 covariance agrees with independently assembled sandwich,any
+inference,Continuous interactions keep original continuous scales centred,any
+inference,Holm family and global adjustments match independent p.adjust,any
+inference,Primary effect confidence intervals are finite and bounded where appropriate,any
+inference,Missing attendance worst-case bounds obey source range,any
+inference,All original inference methods retained with explicit replacement evidence,any
+inference,No Phase 4 operations in inference source modules,any
+inference,Exported inference results equal computed data,any
+reporting,C07 has unchanged estimate and explicitly unavailable boundary interval,any
+reporting,C07 missing root is mathematical rather than rounding,any
+reporting,Near-zero chi-square statistics cannot manufacture zero-width intervals,any
+reporting,Chi-square upper-root boundary is tested on either side,any
+reporting,Ordinary chi-square inversion retains the endpoint equations,any
+reporting,Valid zero lower endpoint is not confused with missing upper endpoint,any
+reporting,Unavailability cannot be silently padded to contain the estimate,any
+reporting,All original statistics effects p-values and multiplicity remain identical,any
+reporting,Only three previously invalid C07 intervals change numeric cells,any
+reporting,Every available Cramer interval contains its unrounded point estimate,any
+reporting,Numerical zero p-values render as inequalities and preserve raw zero,any
+reporting,Nonzero extreme p-values retain scientific magnitude,any
+reporting,Single-df tests omit a second unavailable df,any
+reporting,Adjusted and unadjusted probabilities have unambiguous labels,any
+reporting,Small nonzero effects never round into equality,any
+reporting,Report distinguishes marginal and simultaneous intervals,any
+reporting,F04 caveat is prominent in the report with actual diagnostics,any
+reporting,Continuous S02 caveat distinguishes additive and interaction HC3 sources,any
+models,Feature manifest excludes both targets IDs and all post-exam fields,any
+models,Retrospective contract makes no verified four-week timing claim,any
+models,Stratified splitting is deterministic and restores RNG,any
+models,Partition IDs are disjoint and cover every fixture record,any
+models,CV folds are deterministic stratified training partitions,any
+models,Numeric imputation uses training median despite shifted evaluation data,any
+models,Optional scaling learns only training means and SDs,any
+models,Default numerical predictors retain original units,any
+models,None remains a real category and never a missing token,any
+models,Novel categories deterministically map to saved reference encoding,any
+models,Missing categories are explicit without missing encoded values,any
+models,Encoded zero-variance or linearly dependent columns are removed,any
+models,All-missing numeric training predictors fail instead of borrowing a median,any
+models,Prediction schema rejects targets extras missing columns and wrong types,any
+models,Numerical bounds nonfinite values and reserved categories fail,any
+models,Training identity validation rejects duplicate or evaluation ID ambiguity,any
+models,RMSE MAE and SSE SST R2 match hand calculations,any
+models,Constant assessment outcomes yield undefined R2,any
+models,Fail event is numeric one independent of factor ordering,any
+models,Failure confusion metrics and rank AUC match a hand fixture,any
+models,Tied probability AUC and average precision have correct baseline values,any
+models,Log-loss and Brier use failure probabilities and stay finite at endpoints,any
+models,Perfect binned calibration fixture has intercept zero and slope one,any
+models,Constant forecast calibration slope is explicitly unavailable,any
+models,Reliability bin counts cover every record including probabilities zero one,any
+models,Platt calibration mapping is deterministic identity when coefficients zero one,any
+models,Backward cached AIC agrees with MASS stepAIC on independent fixtures,any
+models,Stepwise trace never increases the training-only AIC criterion,any
+models,Mean and prevalence baselines learn only supplied training responses,any
+models,Regression response is never standardized or changed,any
+models,Saved-model round-trip reproduces score intervals and failure risks,any
+models,Model selection signature cannot receive the test vault,any
+models,Predictive modules never hardcode working directories or install packages,any
+models,Bootstrap is seeded and restores RNG without refitting,any
+models,Production split covers all 40248 undergraduates with no overlap,private
+models,Production split and fold assignments reproduce exactly,private
+models,All fold recipes match analysis IDs and exclude assessment validation test,private
+models,All models have one out-of-fold prediction per training ID,private
+models,Final preprocessing and models use training IDs only,private
+models,Selected configurations minimize the frozen CV validation criterion,private
+models,Calibration fit uses training OOF labels and validation selection only,private
+models,Final model artifact serialization reproduces validation predictions,private
+models,CV stepwise selection and recipe lineage never include evaluation IDs,private
+models,Selection and final feature contract hashes remain frozen,private
+models,One completed test-release receipt is recorded before any reuse,private
+models,Frozen model and evaluation manifests are unchanged after test assessment,private
+models,Test prediction IDs exactly match the held-out split,private
+models,Final probabilities and event labels consistently use Fail,private
+models,Final regression metrics match independent arithmetic in original marks,private
+models,Final confusion counts and exact majority baseline are correctly oriented,private
+models,Final uncertainty and reliability tables include their actual denominators,private
+models,Rerun reuses the saved assessment without changing receipt or predictions,private
+models,All eleven scientific charts exist as valid PNG and PDF exports,private
+models,Predictive artifacts never approve prospective deployment,private
+pca,Frozen protocol gives eleven primary and seventeen wide eligible features,any
+pca,Development data drops every test-partition record,any
+pca,Development data rejects a split that does not match the cohort,any
+pca,Loadings are orthonormal and eigenvalues sum to the number of features,any
+pca,Training scores are uncorrelated with variances equal to eigenvalues,any
+pca,Loadings and eigenvalues match an independent correlation eigen-decomposition,any
+pca,Imputation centring and scaling come from training rows only,any
+pca,Component signs are deterministic and orient the largest loading positive,any
+pca,Targets identifiers post-exam and categorical fields are rejected,any
+pca,Constant training features are rejected instead of dividing by zero,any
+pca,Fixed variants keep two and five components,any
+pca,Variance variants keep the smallest sufficient number of components,any
+pca,Unknown variants are rejected,any
+pca,All components reproduce original-feature predictions for both outcomes,any
+pca,Regression predicts unscaled marks and classification predicts P(Fail),any
+pca,Variant models reject training rows that differ from the PCA rows,any
+pca,Verdict follows the frozen one percent rule at its boundaries,any
+pca,Component labels come from the loadings they describe,any
+pca,Stability ignores sign flips and detects swapped components,any
+pca,Parallel analysis finds one planted factor and none in noise,any
+pca,Seeded procedures repeat exactly and restore the random state,any
+pca,Paired bootstrap difference has the right sign and is zero for equal models,any
+pca,Report numbers never print a negative zero,any
+pca,Markdown tables refuse text that would break their columns,any
+pca,Plot labels are spread to a minimum gap without changing their order,any
+pca,Comparison entry point has no argument that could receive test data,any
+pca,PCA module has no working-directory changes installs or typed-in component names,any
+pca,Protocol files still match their pre-analysis hashes,private
+pca,No test-partition record appears in any fit or prediction,private
+pca,Folds are the frozen Phase 4 folds,private
+pca,Each configuration predicts every training record exactly once out of fold,private
+pca,Every fold PCA was fitted on analysis rows only,private
+pca,Chosen component counts are minimal for their variance target in every fold,private
+pca,All-component PCA reproduces the original-feature model out of fold,private
+pca,Summary metrics match independent arithmetic on saved predictions,private
+pca,Every verdict can be rederived from its stored relative changes,private
+pca,Phase 4 context rows equal the frozen Phase 4 selection table,private
+pca,Frozen Phase 4 evaluation artifacts are unchanged,private
+pca,Exported tables carry the synthetic label,private
+pca,Report quotes the generated tables and never a PCA test metric,private
+pca,All planned figures exist as valid PNG and PDF files,private
+bayesian_checks,Frozen settings use the four original predictors and all 36 eligible predictors,any
+bayesian_checks,A changed protocol or settings file stops the run,any
+bayesian_checks,"Stratified sample keeps the training Fail share, repeats exactly and restores the RNG",private
+bayesian_checks,Preprocessing learns medians from the sampled rows only,any
+bayesian_checks,Classical fit equals stats::glm and models Fail as the event,any
+bayesian_checks,Complete separation is flagged and still returns probabilities,any
+bayesian_checks,"Failure probability is the posterior mean, not the mean coefficient plugged in",any
+bayesian_checks,Columns must match the fitted coefficients in name and order,any
+bayesian_checks,Convergence gate passes good chains and rejects shifted or sticky ones,any
+bayesian_checks,"Convergence gate rejects divergences, treedepth hits and low E-BFMI",any
+bayesian_checks,A failed gate triggers exactly one refit with twice the iterations,any
+bayesian_checks,Prior predictive spread grows with the prior scale,any
+bayesian_checks,Posterior predictive check accepts matching data and flags a wrong group,any
+bayesian_checks,Small-sample rule needs both a 1% median gain and 15 wins of 20,any
+bayesian_checks,Repeat study keeps the 75% win rule and reports near-zero cases separately,any
+bayesian_checks,Repeat wording follows the computed verdict,any
+bayesian_checks,"Report wording handles tiny times, missing indicators and prior ranges",any
+bayesian_checks,Small samples where the classical model gives near-zero risks are counted,private
+bayesian_checks,Reversing the event flips the estimate and swaps the interval ends,any
+bayesian_checks,"Phase 8 modules never set directories, install packages or open the test vault",any
+bayesian_checks,Stan matches a posterior computed on a grid without Stan,any
+bayesian_checks,Stan repeats exactly with one seed and a tighter prior shrinks the slope,any
+bayesian_checks,A saved fit is refused when its data or settings differ,any
+bayesian_results,"Sample, unused training and validation records never overlap",private
+bayesian_results,"All six main fits converge, rechecked from the saved draws",private
+bayesian_results,Bayesian and matched classical models use the same rows and columns,private
+bayesian_results,Every evaluation record has one probability per model,private
+bayesian_results,Full-data classical model reproduces the Phase 4 validation log-loss,private
+bayesian_results,Exported metrics equal a direct calculation from the predictions,private
+bayesian_results,Verdicts follow the frozen 1% rule,private
+bayesian_results,Coefficient table matches the saved draws and classical fit,private
+bayesian_results,Posterior predictive table covers all sampled records in each grouping,private
+bayesian_results,Small-sample study has 20 samples per size and model,private
+bayesian_results,Repeat study uses 200 new samples and the report states its verdict,private
+bayesian_results,Report discloses that the frozen separation limit missed near-zero classical risks,private
+bayesian_results,"Report states scope, synthetic data and unused test set",private
+bayesian_results,Protocol files still match their frozen hashes,private
+policy,Formula cut-off is 15/115 and matches the pass-probability form,any
+policy,"At the cut-off both actions cost the same, and an alert is given",any
+policy,"Invalid costs, probabilities and effectiveness are refused",any
+policy,Event is Fail: a missed failure costs 100 and an unnecessary alert 15,any
+policy,Policy summary matches a hand count,any
+policy,"Capacity takes the highest risks, never below the cut-off, with a fixed tie order",any
+policy,Grid search equals a direct search and prefers the lower cut-off on ties,any
+policy,Cut-off selection sees validation only,any
+policy,With perfect calibration the formula cut-off is the cheapest,any
+policy,Posterior expected loss gives the same alerts as the posterior mean,any
+policy,Comparison rule needs both the 2% margin and an interval that excludes zero,any
+policy,Bootstrap repeats exactly and covers the estimate,any
+policy,Risk bands split at the cut-off and count every student once,any
+policy,Locked cut-offs cannot change once written,any
+policy,Re-used test is scored once and then read back,any
+policy,Report says when 0.130 loses to another policy,any
+policy,"Phase 9 modules fit no models, set no directories and install nothing",any
+policy,"Primary set is the 18,173 unused training records and overlaps nothing",private
+policy,Cut-offs were locked before scoring and match the saved file,private
+policy,Every policy row balances and its cost is 100 x missed + 15 x false alerts,private
+policy,Default policy on the re-used test matches the published Phase 4 counts,private
+policy,Bayesian policy uses posterior draws correctly on real records,private
+policy,Capacity policies never exceed their limit,private
+policy,Sensitivity tables use the matching formula cut-offs,private
+policy,"Report states scope, simulated costs and the re-used test set",private
+policy,Protocol files still match their frozen hashes,private
+trial,Sample size matches the textbook values 64 and 394 per group,any
+trial,"No effect gives power equal to the 5% test level, and extra model terms cost a little power",any
+trial,The detectable effect is the inverse of the sample size,any
+trial,Impossible planning values are refused,any
+trial,"Dropout, consent and sharing follow the hand calculation",any
+trial,"Randomising tutorial groups needs more students, by about 1 + (m - 1) x ICC",any
+trial,Blocks split at the planned cut points,any
+trial,Residual SD per design comes from the matching linear model,any
+trial,The more complex design is chosen only when it saves at least 5%,any
+trial,"Randomisation is balanced in every block, repeatable and complete",any
+trial,Randomisation leaves the session's random numbers alone,any
+trial,The planned analysis equals ordinary linear models,any
+trial,Trial decision follows the rule fixed in advance,any
+trial,"Simulated trials keep the cap, the seed and the planned size",any
+trial,Uneven dropout biases the simple comparison,any
+trial,The example trial's robust interval belongs to the support effect,any
+trial,Alert-policy link reproduces a hand-worked example,any
+trial,Design modules install nothing and never write to the source data,any
+trial,"Planning uses the 28,173 training records and nothing else",private
+trial,Every sample size reaches its power and one student fewer does not,private
+trial,The recommended design follows the frozen 5% rule,private
+trial,Simulation meets the limits fixed in advance,private
+trial,"With no gain, or a gain that lifts everyone, the link matches the Phase 9 costs",private
+trial,The example allocation list is balanced and uses made-up student numbers,private
+trial,Reports say no trial was run and mark simulated results,private
+trial,Protocol files still match their frozen hashes,private
+weekly,Data with one record per student are refused as a time series,any
+weekly,"Without noise, weekly hours equal the hand calculation",any
+weekly,"The simulated panel passes its own validator, is repeatable and uses made-up codes",any
+weekly,The validator finds every planted error,any
+weekly,Features at week w use nothing recorded later,any
+weekly,Features match a hand-worked class of two,any
+weekly,Early-warning rows drop students who already left and count later leavers as events,any
+weekly,A student whose last record is this week is still enrolled when the prediction is made,any
+weekly,Leaving rows use last week's hours and stop when the student leaves,any
+weekly,Outcomes of the test semesters cannot change the predictions,any
+weekly,SD of a student's trend matches the formula and a simulation,any
+weekly,Flag chances agree with the normal formula for one look,any
+weekly,The forecast uses earlier semesters only,any
+weekly,Students needed follows the variance formula,any
+weekly,Mixed and ordinary trend models return the weekly trend with an interval,any
+weekly,A panel on which the first fitting attempt fails is fitted with a rescaled week,any
+weekly,Repeated panels average the gain over the previous score within each panel,any
+weekly,The simulation never reads the project data,any
+weekly,Project data: one record per student and no time column,private
+weekly,"Saved panel is valid, complete and marked as simulated",any
+weekly,Trend recovery is judged by the limits fixed in advance,any
+weekly,Early warning is fitted on earlier and tested on later semesters,any
+weekly,Repeated panels use 200 fresh panels and the same weeks,any
+weekly,Strict rule keeps false alarms near 10% over the semester,any
+weekly,Report separates the plan from the simulated demonstration,any
+weekly,"Protocol, settings and schema still match their frozen hashes",any
+dashboard,The small score model gives exactly the saved model's marks and intervals,private
+dashboard,The small risk model gives exactly the saved model's calibrated risk,private
+dashboard,Bayesian risk and interval equal the saved Phase 8 predictions,private
+dashboard,The form asks for exactly the 36 approved inputs and nothing about the outcome,any
+dashboard,Typical values and both examples are valid and can be scored,any
+dashboard,Each invalid input is refused with a message that names the field,any
+dashboard,Not known is accepted only where the source data allow missing values,any
+dashboard,An unusual combination of inputs is marked as extrapolation,any
+dashboard,Reasons add up to the model's log-odds,any
+dashboard,"The alert follows the locked cut-off, also exactly at it",any
+dashboard,"The reliability line uses records with a similar risk, not a wide band",private
+dashboard,Small negative numbers are not shown as minus zero,any
+dashboard,With costs 100 and 15 the cost page repeats the Phase 9 table,any
+dashboard,"Capacity, own cut-off and weaker support change the result as expected",any
+dashboard,A cheaper rule is suggested only if it respects the alert limit,any
+dashboard,Invalid costs are refused in plain words,any
+dashboard,Unfiltered groups match the Phase 2 table and an empty filter is handled,any
+dashboard,Numeric groups use every record once and show unknown values as a group,any
+dashboard,Missing PCA or Bayesian results give a notice and the rest still works,any
+dashboard,The server scores valid inputs and shows no result for invalid ones,any
+dashboard,No model is fitted while the app runs,any
+dashboard,"The app code holds no training call, no internet address and no outdated numbers",any
+dashboard,Every page carries the synthetic label and every input has a label,any
+dashboard,A bundle that is missing or was changed is refused,any
+dashboard,"The app starts in its own process, answers and stays up",any
+dashboard,The exported bundle lists its sources and they are unchanged,any
+dashboard,Every figure and report shown in the app exists,any

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">How EduRisk Analytics works</title>
+<desc id="d">Eight stages from left to right: dataset, data validation, preprocessing, statistical analysis, predictive models, model evaluation, decision policy and Shiny dashboard. Automated tests check the rules at every stage.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#1a62b5"/></marker></defs>
+<rect width="1200" height="640" rx="14" fill="#ffffff"/>
+<text x="30" y="54" font-size="28" font-weight="600" fill="#10264a">From synthetic records to an alert decision</text>
+<g><rect x="30" y="96" width="255" height="168" rx="10" fill="#eef4fb" stroke="#b9cfe9" stroke-width="1.5"/>
+<text x="48" y="136" font-size="22" font-weight="600" fill="#10264a">Dataset</text>
+<text x="48" y="172" font-size="19" fill="#33415a">Synthetic exam records:</text>
+<text x="48" y="199" font-size="19" fill="#33415a">100,000 rows, 44 columns</text>
+</g>
+<g><rect x="325" y="96" width="255" height="168" rx="10" fill="#eef4fb" stroke="#b9cfe9" stroke-width="1.5"/>
+<text x="343" y="136" font-size="22" font-weight="600" fill="#10264a">Data validation</text>
+<text x="343" y="172" font-size="19" fill="#33415a">Types, ranges, repeated</text>
+<text x="343" y="199" font-size="19" fill="#33415a">records, missing values</text>
+</g>
+<g><rect x="620" y="96" width="255" height="168" rx="10" fill="#eef4fb" stroke="#b9cfe9" stroke-width="1.5"/>
+<text x="638" y="136" font-size="22" font-weight="600" fill="#10264a">Preprocessing</text>
+<text x="638" y="172" font-size="19" fill="#33415a">40,248 undergraduates,</text>
+<text x="638" y="199" font-size="19" fill="#33415a">split 70 / 15 / 15; gaps</text>
+<text x="638" y="226" font-size="19" fill="#33415a">filled from training part</text>
+</g>
+<g><rect x="915" y="96" width="255" height="168" rx="10" fill="#eef4fb" stroke="#b9cfe9" stroke-width="1.5"/>
+<text x="933" y="136" font-size="22" font-weight="600" fill="#10264a">Statistical analysis</text>
+<text x="933" y="172" font-size="19" fill="#33415a">31 questions: effect sizes,</text>
+<text x="933" y="199" font-size="19" fill="#33415a">intervals, correction for</text>
+<text x="933" y="226" font-size="19" fill="#33415a">many tests</text>
+</g>
+<g><rect x="30" y="332" width="255" height="168" rx="10" fill="#eef4fb" stroke="#b9cfe9" stroke-width="1.5"/>
+<text x="48" y="372" font-size="22" font-weight="600" fill="#10264a">Predictive models</text>
+<text x="48" y="408" font-size="19" fill="#33415a">Linear and logistic</text>
+<text x="48" y="435" font-size="19" fill="#33415a">regression, Bayesian</text>
+<text x="48" y="462" font-size="19" fill="#33415a">model, PCA comparison</text>
+</g>
+<g><rect x="325" y="332" width="255" height="168" rx="10" fill="#eef4fb" stroke="#b9cfe9" stroke-width="1.5"/>
+<text x="343" y="372" font-size="22" font-weight="600" fill="#10264a">Model evaluation</text>
+<text x="343" y="408" font-size="19" fill="#33415a">Five folds, then one test</text>
+<text x="343" y="435" font-size="19" fill="#33415a">on 6,039 records; errors</text>
+<text x="343" y="462" font-size="19" fill="#33415a">by student group</text>
+</g>
+<g><rect x="620" y="332" width="255" height="168" rx="10" fill="#10264a" stroke="#10264a" stroke-width="1.5"/>
+<text x="638" y="372" font-size="22" font-weight="600" fill="#ffffff">Decision policy</text>
+<text x="638" y="408" font-size="19" fill="#d5e0f0">Alert limit from assumed</text>
+<text x="638" y="435" font-size="19" fill="#d5e0f0">costs: 15 / 115 = 13.0%</text>
+</g>
+<g><rect x="915" y="332" width="255" height="168" rx="10" fill="#10264a" stroke="#10264a" stroke-width="1.5"/>
+<text x="933" y="372" font-size="22" font-weight="600" fill="#ffffff">Shiny dashboard</text>
+<text x="933" y="408" font-size="19" fill="#d5e0f0">Shows saved results and</text>
+<text x="933" y="435" font-size="19" fill="#d5e0f0">estimates; never fits</text>
+<text x="933" y="462" font-size="19" fill="#d5e0f0">a model</text>
+</g>
+<path d="M289 180H321" fill="none" stroke="#1a62b5" stroke-width="3" marker-end="url(#a)"/>
+<path d="M584 180H616" fill="none" stroke="#1a62b5" stroke-width="3" marker-end="url(#a)"/>
+<path d="M879 180H911" fill="none" stroke="#1a62b5" stroke-width="3" marker-end="url(#a)"/>
+<path d="M289 416H321" fill="none" stroke="#1a62b5" stroke-width="3" marker-end="url(#a)"/>
+<path d="M584 416H616" fill="none" stroke="#1a62b5" stroke-width="3" marker-end="url(#a)"/>
+<path d="M879 416H911" fill="none" stroke="#1a62b5" stroke-width="3" marker-end="url(#a)"/>
+<path d="M1042 268V298H157V328" fill="none" stroke="#1a62b5" stroke-width="3" marker-end="url(#a)"/>
+<rect x="30" y="540" width="1140" height="70" rx="10" fill="#ffffff" stroke="#6f86aa" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="48" y="582" font-size="19" fill="#33415a"><tspan font-weight="600" fill="#10264a">Checked by tests:</tspan> settings stay locked; test records never choose a model; published numbers have a source</text>
+</svg>

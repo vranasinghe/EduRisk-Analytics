@@ -1,0 +1,3 @@
+"cohort","rows","columns","duplicate_rows","duplicate_ids","pass","fail","fail_pct","complete_records","missing_cells","synthetic"
+"full",100000,44,0,0,77389,22611,22.611,59798,49196,TRUE
+"undergraduate",40248,44,0,0,31195,9053,22.493043132578,24182,19608,TRUE

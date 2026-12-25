@@ -1,0 +1,7 @@
+"comparison","method","estimate","conf_low","conf_high","p_adjusted","interval","synthetic"
+"Hard-Easy","Tukey-Kramer difficulty",-15.10055605875,-15.5955161422813,-14.6055959752188,0,"95% familywise under homoscedastic model",TRUE
+"Medium-Easy","Tukey-Kramer difficulty",-7.32639507203366,-7.75420695322307,-6.89858319084424,0,"95% familywise under homoscedastic model",TRUE
+"Medium-Hard","Tukey-Kramer difficulty",7.77416098671637,7.3460489760853,8.20227299734745,0,"95% familywise under homoscedastic model",TRUE
+"Hard-Easy","Pairwise Welch difficulty",-15.100556058741,-15.6054748379756,-14.5956372795065,0,"Bonferroni simultaneous >=95% within 3 difficulty contrasts",TRUE
+"Medium-Easy","Pairwise Welch difficulty",-7.32639507203384,-7.76115047651556,-6.89163966755212,0,"Bonferroni simultaneous >=95% within 3 difficulty contrasts",TRUE
+"Medium-Hard","Pairwise Welch difficulty",7.7741609867072,7.33497744241236,8.21334453100205,0,"Bonferroni simultaneous >=95% within 3 difficulty contrasts",TRUE

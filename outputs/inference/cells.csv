@@ -1,0 +1,275 @@
+"id","scenario","group","category","observed","expected","standardized_residual","synthetic"
+"P01","available_case","Rural","Fail",1873,1804.16698966408,2.05707566692198,TRUE
+"P01","available_case","Suburban","Fail",3196,3192.88747266945,0.0777668139738802,TRUE
+"P01","available_case","Urban","Fail",3984,4055.94553766647,-1.72713657472074,TRUE
+"P01","available_case","Rural","Pass",6148,6216.83301033592,-2.05707566692199,TRUE
+"P01","available_case","Suburban","Pass",10999,11002.1125273305,-0.0777668139738574,TRUE
+"P01","available_case","Urban","Pass",14048,13976.0544623335,1.72713657472075,TRUE
+"P02","available_case","1","Fail",8245,8293.18500298151,-2.07454662561152,TRUE
+"P02","available_case","0","Fail",808,759.814997018485,2.07454662561154,TRUE
+"P02","available_case","1","Pass",28625,28576.8149970185,2.07454662561152,TRUE
+"P02","available_case","0","Pass",2570,2618.18500298151,-2.07454662561154,TRUE
+"P03","available_case","High School","Fail",13558,13510.52472,0.731845921676375,TRUE
+"P03","available_case","Undergraduate","Fail",9053,9100.47528,-0.731845921676375,TRUE
+"P03","available_case","High School","Pass",46194,46241.47528,-0.731845921676347,TRUE
+"P03","available_case","Undergraduate","Pass",31195,31147.52472,0.731845921676347,TRUE
+"C01","available_case","Moderate","High",1863,1848.75591333731,0.442456825242339,TRUE
+"C01","available_case","Noisy","High",749,766.406479825084,-0.729726753284466,TRUE
+"C01","available_case","Quiet","High",2574,2570.83760683761,0.0941020911964641,TRUE
+"C01","available_case","Moderate","Low",6508,6478.48847147684,0.617161640794211,TRUE
+"C01","available_case","Noisy","Low",2718,2685.67392168555,0.912374771408013,TRUE
+"C01","available_case","Quiet","Low",8947,9008.83760683761,-1.23881659821199,TRUE
+"C01","available_case","Moderate","Medium",5977,6020.75561518585,-0.922732024284876,TRUE
+"C01","available_case","Noisy","Medium",2481,2495.91959848937,-0.424631258717937,TRUE
+"C01","available_case","Quiet","Medium",8431,8372.32478632479,1.1853418007516,TRUE
+"C02","available_case","Charter","Fail",958,910.96824686941,1.86637569170948,TRUE
+"C02","available_case","Private","Fail",3135,3152.84985589346,-0.447277915441514,TRUE
+"C02","available_case","Public","Fail",4960,4989.18189723713,-0.700418553871977,TRUE
+"C02","available_case","Charter","Pass",3092,3139.03175313059,-1.86637569170948,TRUE
+"C02","available_case","Private","Pass",10882,10864.1501441065,0.447277915441514,TRUE
+"C02","available_case","Public","Pass",17221,17191.8181027629,0.700418553871955,TRUE
+"C03","available_case","Flashcards","High",2536,2468.52265951103,1.8202624522168,TRUE
+"C03","available_case","Group Study","High",2350,2392.46173722918,-1.15894217791302,TRUE
+"C03","available_case","Practice Tests","High",2373,2400.87954680978,-0.759933191734195,TRUE
+"C03","available_case","Self-Reading","High",2362,2406.59163188233,-1.21438103584871,TRUE
+"C03","available_case","Summarizing","High",2479,2431.54442456768,1.28738561679609,TRUE
+"C03","available_case","Flashcards","Low",1647,1657.58236434109,-0.326103519453744,TRUE
+"C03","available_case","Group Study","Low",1662,1606.50839793282,1.73016688774477,TRUE
+"C03","available_case","Practice Tests","Low",1608,1612.16085271318,-0.129559352613417,TRUE
+"C03","available_case","Self-Reading","Low",1624,1615.99644702842,0.248989570870471,TRUE
+"C03","available_case","Summarizing","Low",1584,1632.7519379845,-1.51081057452166,TRUE
+"C03","available_case","Flashcards","Medium",4028,4084.89497614788,-1.40752977480858,TRUE
+"C03","available_case","Group Study","Medium",3946,3959.029864838,-0.326145610935011,TRUE
+"C03","available_case","Practice Tests","Medium",4005,3972.95960047704,0.800931259614543,TRUE
+"C03","available_case","Self-Reading","Medium",4019,3982.41192108925,0.9137951211112,TRUE
+"C03","available_case","Summarizing","Medium",4025,4023.70363744782,0.0322519147715517,TRUE
+"C04","available_case","Daily","Fail",2641,2699.83996720334,-1.53544558752952,TRUE
+"C04","available_case","Rarely","Fail",1833,1822.16142417015,0.322708482045001,TRUE
+"C04","available_case","Weekly","Fail",4579,4530.99860862652,1.14608659575999,TRUE
+"C04","available_case","Daily","Pass",9362,9303.16003279666,1.53544558752952,TRUE
+"C04","available_case","Rarely","Pass",6268,6278.83857582985,-0.322708482044994,TRUE
+"C04","available_case","Weekly","Pass",15565,15613.0013913735,-1.14608659575997,TRUE
+"C05","available_case","Excellent","Fail",1293,1273.82216831498,0.66248154679412,TRUE
+"C05","available_case","Fair","Fail",2967,2965.2613760563,0.0450181469284028,TRUE
+"C05","available_case","Good","Fail",2942,2928.73115986458,0.34456211986771,TRUE
+"C05","available_case","Poor","Fail",1257,1291.18529576414,-1.17435422849953,TRUE
+"C05","available_case","Excellent","Pass",4356,4375.17783168502,-0.66248154679412,TRUE
+"C05","available_case","Fair","Pass",10183,10184.7386239437,-0.0450181469284146,TRUE
+"C05","available_case","Good","Pass",10046,10059.2688401354,-0.344562119867686,TRUE
+"C05","available_case","Poor","Pass",4469,4434.81470423587,1.17435422849952,TRUE
+"C06","available_case","High School","Fail",13558,13510.52472,0.731845921676375,TRUE
+"C06","available_case","Undergraduate","Fail",9053,9100.47528,-0.731845921676375,TRUE
+"C06","available_case","High School","Pass",46194,46241.47528,-0.731845921676347,TRUE
+"C06","available_case","Undergraduate","Pass",31195,31147.52472,0.731845921676347,TRUE
+"C07","available_case","High School","High",7692,7694.86256,-0.0551084370836175,TRUE
+"C07","available_case","Undergraduate","High",5186,5183.13744,0.0551084370836175,TRUE
+"C07","available_case","High School","Low",26950,26961.89496,-0.154141807336405,TRUE
+"C07","available_case","Undergraduate","Low",18173,18161.10504,0.154141807336405,TRUE
+"C07","available_case","High School","Medium",25110,25095.24248,0.192809216334648,TRUE
+"C07","available_case","Undergraduate","Medium",16889,16903.75752,-0.192809216334648,TRUE
+"P01","six_field_complete","Rural","Fail",1143,1085.8855760483,2.20052827275584,TRUE
+"P01","six_field_complete","Suburban","Fail",1919,1937.74989661732,-0.603127275048568,TRUE
+"P01","six_field_complete","Urban","Fail",2369,2407.36452733438,-1.19005765010632,TRUE
+"P01","six_field_complete","Rural","Pass",3692,3749.1144239517,-2.20052827275585,TRUE
+"P01","six_field_complete","Suburban","Pass",6709,6690.25010338268,0.603127275048576,TRUE
+"P01","six_field_complete","Urban","Pass",8350,8311.63547266562,1.19005765010632,TRUE
+"P02","six_field_complete","1","Fail",4945,4973.96232735092,-1.6076074318776,TRUE
+"P02","six_field_complete","0","Fail",486,457.037672649078,1.60760743187759,TRUE
+"P02","six_field_complete","1","Pass",17202,17173.0376726491,1.6076074318775,TRUE
+"P02","six_field_complete","0","Pass",1549,1577.96232735092,-1.60760743187759,TRUE
+"P03","six_field_complete","High School","Fail",8116,8068.66370112713,0.94226590723175,TRUE
+"P03","six_field_complete","Undergraduate","Fail",5431,5478.33629887287,-0.94226590723175,TRUE
+"P03","six_field_complete","High School","Pass",27500,27547.3362988729,-0.942265907231768,TRUE
+"P03","six_field_complete","Undergraduate","Pass",18751,18703.6637011271,0.942265907231768,TRUE
+"C01","six_field_complete","Moderate","High",1112,1095.820982549,0.651386011925802,TRUE
+"C01","six_field_complete","Noisy","High",458,465.528988503846,-0.4054214107415,TRUE
+"C01","six_field_complete","Quiet","High",1521,1529.65002894715,-0.333210299180846,TRUE
+"C01","six_field_complete","Moderate","Low",3900,3894.40100074436,0.151167052048798,TRUE
+"C01","six_field_complete","Noisy","Low",1685,1654.42767347614,1.10397435576288,TRUE
+"C01","six_field_complete","Quiet","Low",5400,5436.17132577951,-0.934384729572112,TRUE
+"C01","six_field_complete","Moderate","Medium",3561,3582.77801670664,-0.593572023889072,TRUE
+"C01","six_field_complete","Noisy","Medium",1499,1522.04333802001,-0.84000959990159,TRUE
+"C01","six_field_complete","Quiet","Medium",5046,5001.17864527334,1.16883887344321,TRUE
+"C02","six_field_complete","Charter","Fail",576,545.076379124969,1.58585003138531,TRUE
+"C02","six_field_complete","Private","Fail",1880,1888.34041849309,-0.269871348874655,TRUE
+"C02","six_field_complete","Public","Fail",2975,2997.58320238194,-0.699786315365884,TRUE
+"C02","six_field_complete","Charter","Pass",1851,1881.92362087503,-1.58585003138531,TRUE
+"C02","six_field_complete","Private","Pass",6528,6519.65958150691,0.269871348874655,TRUE
+"C02","six_field_complete","Public","Pass",10372,10349.4167976181,0.69978631536587,TRUE
+"C03","six_field_complete","Flashcards","High",1518,1482.48387230171,1.23572165972919,TRUE
+"C03","six_field_complete","Group Study","High",1420,1428.92895542139,-0.314972853479812,TRUE
+"C03","six_field_complete","Practice Tests","High",1405,1428.33057646183,-0.823126366619175,TRUE
+"C03","six_field_complete","Self-Reading","High",1429,1443.58923993053,-0.512669670717689,TRUE
+"C03","six_field_complete","Summarizing","High",1463,1451.66735588454,0.397399732375014,TRUE
+"C03","six_field_complete","Flashcards","Low",1009,1017.35071540815,-0.32936844877325,TRUE
+"C03","six_field_complete","Group Study","Low",1009,980.598792490282,1.13572330123949,TRUE
+"C03","six_field_complete","Practice Tests","Low",1008,980.188156480026,1.1123311049144,TRUE
+"C03","six_field_complete","Self-Reading","Low",965,990.659374741543,-1.02214919120334,TRUE
+"C03","six_field_complete","Summarizing","Low",974,996.202960879993,-0.882613314003587,TRUE
+"C03","six_field_complete","Flashcards","Medium",2428,2455.16541229013,-0.865630321186575,TRUE
+"C03","six_field_complete","Group Study","Medium",2347,2366.47225208833,-0.629085627338836,TRUE
+"C03","six_field_complete","Practice Tests","Medium",2361,2365.48126705814,-0.14479813872748,TRUE
+"C03","six_field_complete","Self-Reading","Medium",2431,2390.75138532793,1.29531980346504,TRUE
+"C03","six_field_complete","Summarizing","Medium",2415,2404.12968323546,0.34910786165883,TRUE
+"C04","six_field_complete","Daily","Fail",1529,1598.6212058556,-2.35401017106232,TRUE
+"C04","six_field_complete","Rarely","Fail",1118,1105.42477876106,0.481285630442428,TRUE
+"C04","six_field_complete","Weekly","Fail",2784,2726.95401538334,1.75813787416296,TRUE
+"C04","six_field_complete","Daily","Pass",5589,5519.37879414441,2.35401017106231,TRUE
+"C04","six_field_complete","Rarely","Pass",3804,3816.57522123894,-0.481285630442428,TRUE
+"C04","six_field_complete","Weekly","Pass",9358,9415.04598461666,-1.75813787416299,TRUE
+"C05","six_field_complete","Excellent","Fail",822,813.684269291208,0.359047133338856,TRUE
+"C05","six_field_complete","Fair","Fail",1933,1903.61243900422,0.949120775595642,TRUE
+"C05","six_field_complete","Good","Fail",1892,1890.58630386238,0.0457303583508516,TRUE
+"C05","six_field_complete","Poor","Fail",784,823.116987842197,-1.68096121601587,TRUE
+"C05","six_field_complete","Excellent","Pass",2801,2809.31573070879,-0.359047133338861,TRUE
+"C05","six_field_complete","Fair","Pass",6543,6572.38756099578,-0.949120775595649,TRUE
+"C05","six_field_complete","Good","Pass",6526,6527.41369613762,-0.0457303583508663,TRUE
+"C05","six_field_complete","Poor","Pass",2881,2841.8830121578,1.68096121601587,TRUE
+"C06","six_field_complete","High School","Fail",8116,8068.66370112713,0.94226590723175,TRUE
+"C06","six_field_complete","Undergraduate","Fail",5431,5478.33629887287,-0.94226590723175,TRUE
+"C06","six_field_complete","High School","Pass",27500,27547.3362988729,-0.942265907231768,TRUE
+"C06","six_field_complete","Undergraduate","Pass",18751,18703.6637011271,0.942265907231768,TRUE
+"C07","six_field_complete","High School","High",4557,4555.18860162547,0.04519331370177,TRUE
+"C07","six_field_complete","Undergraduate","High",3091,3092.81139837453,-0.0451933137017586,TRUE
+"C07","six_field_complete","High School","Low",16108,16136.7317970501,-0.480937313814369,TRUE
+"C07","six_field_complete","Undergraduate","Low",10985,10956.2682029499,0.480937313814369,TRUE
+"C07","six_field_complete","High School","Medium",14951,14924.0796013245,0.454628964940477,TRUE
+"C07","six_field_complete","Undergraduate","Medium",10106,10132.9203986755,-0.454628964940477,TRUE
+"P01","retrospective_single_imputation","Rural","Fail",1873,1804.16698966408,2.05707566692198,TRUE
+"P01","retrospective_single_imputation","Suburban","Fail",3196,3192.88747266945,0.0777668139738802,TRUE
+"P01","retrospective_single_imputation","Urban","Fail",3984,4055.94553766647,-1.72713657472074,TRUE
+"P01","retrospective_single_imputation","Rural","Pass",6148,6216.83301033592,-2.05707566692199,TRUE
+"P01","retrospective_single_imputation","Suburban","Pass",10999,11002.1125273305,-0.0777668139738574,TRUE
+"P01","retrospective_single_imputation","Urban","Pass",14048,13976.0544623335,1.72713657472075,TRUE
+"P02","retrospective_single_imputation","1","Fail",8245,8293.18500298151,-2.07454662561152,TRUE
+"P02","retrospective_single_imputation","0","Fail",808,759.814997018485,2.07454662561154,TRUE
+"P02","retrospective_single_imputation","1","Pass",28625,28576.8149970185,2.07454662561152,TRUE
+"P02","retrospective_single_imputation","0","Pass",2570,2618.18500298151,-2.07454662561154,TRUE
+"P03","retrospective_single_imputation","High School","Fail",13558,13510.52472,0.731845921676375,TRUE
+"P03","retrospective_single_imputation","Undergraduate","Fail",9053,9100.47528,-0.731845921676375,TRUE
+"P03","retrospective_single_imputation","High School","Pass",46194,46241.47528,-0.731845921676347,TRUE
+"P03","retrospective_single_imputation","Undergraduate","Pass",31195,31147.52472,0.731845921676347,TRUE
+"C01","retrospective_single_imputation","Moderate","High",1863,1848.75591333731,0.442456825242339,TRUE
+"C01","retrospective_single_imputation","Noisy","High",749,766.406479825084,-0.729726753284466,TRUE
+"C01","retrospective_single_imputation","Quiet","High",2574,2570.83760683761,0.0941020911964641,TRUE
+"C01","retrospective_single_imputation","Moderate","Low",6508,6478.48847147684,0.617161640794211,TRUE
+"C01","retrospective_single_imputation","Noisy","Low",2718,2685.67392168555,0.912374771408013,TRUE
+"C01","retrospective_single_imputation","Quiet","Low",8947,9008.83760683761,-1.23881659821199,TRUE
+"C01","retrospective_single_imputation","Moderate","Medium",5977,6020.75561518585,-0.922732024284876,TRUE
+"C01","retrospective_single_imputation","Noisy","Medium",2481,2495.91959848937,-0.424631258717937,TRUE
+"C01","retrospective_single_imputation","Quiet","Medium",8431,8372.32478632479,1.1853418007516,TRUE
+"C02","retrospective_single_imputation","Charter","Fail",958,910.96824686941,1.86637569170948,TRUE
+"C02","retrospective_single_imputation","Private","Fail",3135,3152.84985589346,-0.447277915441514,TRUE
+"C02","retrospective_single_imputation","Public","Fail",4960,4989.18189723713,-0.700418553871977,TRUE
+"C02","retrospective_single_imputation","Charter","Pass",3092,3139.03175313059,-1.86637569170948,TRUE
+"C02","retrospective_single_imputation","Private","Pass",10882,10864.1501441065,0.447277915441514,TRUE
+"C02","retrospective_single_imputation","Public","Pass",17221,17191.8181027629,0.700418553871955,TRUE
+"C03","retrospective_single_imputation","Flashcards","High",2536,2468.52265951103,1.8202624522168,TRUE
+"C03","retrospective_single_imputation","Group Study","High",2350,2392.46173722918,-1.15894217791302,TRUE
+"C03","retrospective_single_imputation","Practice Tests","High",2373,2400.87954680978,-0.759933191734195,TRUE
+"C03","retrospective_single_imputation","Self-Reading","High",2362,2406.59163188233,-1.21438103584871,TRUE
+"C03","retrospective_single_imputation","Summarizing","High",2479,2431.54442456768,1.28738561679609,TRUE
+"C03","retrospective_single_imputation","Flashcards","Low",1647,1657.58236434109,-0.326103519453744,TRUE
+"C03","retrospective_single_imputation","Group Study","Low",1662,1606.50839793282,1.73016688774477,TRUE
+"C03","retrospective_single_imputation","Practice Tests","Low",1608,1612.16085271318,-0.129559352613417,TRUE
+"C03","retrospective_single_imputation","Self-Reading","Low",1624,1615.99644702842,0.248989570870471,TRUE
+"C03","retrospective_single_imputation","Summarizing","Low",1584,1632.7519379845,-1.51081057452166,TRUE
+"C03","retrospective_single_imputation","Flashcards","Medium",4028,4084.89497614788,-1.40752977480858,TRUE
+"C03","retrospective_single_imputation","Group Study","Medium",3946,3959.029864838,-0.326145610935011,TRUE
+"C03","retrospective_single_imputation","Practice Tests","Medium",4005,3972.95960047704,0.800931259614543,TRUE
+"C03","retrospective_single_imputation","Self-Reading","Medium",4019,3982.41192108925,0.9137951211112,TRUE
+"C03","retrospective_single_imputation","Summarizing","Medium",4025,4023.70363744782,0.0322519147715517,TRUE
+"C04","retrospective_single_imputation","Daily","Fail",2641,2699.83996720334,-1.53544558752952,TRUE
+"C04","retrospective_single_imputation","Rarely","Fail",1833,1822.16142417015,0.322708482045001,TRUE
+"C04","retrospective_single_imputation","Weekly","Fail",4579,4530.99860862652,1.14608659575999,TRUE
+"C04","retrospective_single_imputation","Daily","Pass",9362,9303.16003279666,1.53544558752952,TRUE
+"C04","retrospective_single_imputation","Rarely","Pass",6268,6278.83857582985,-0.322708482044994,TRUE
+"C04","retrospective_single_imputation","Weekly","Pass",15565,15613.0013913735,-1.14608659575997,TRUE
+"C05","retrospective_single_imputation","Excellent","Fail",1293,1270.63200655933,0.76875360836985,TRUE
+"C05","retrospective_single_imputation","Fair","Fail",2967,2957.83517193401,0.23327625126012,TRUE
+"C05","retrospective_single_imputation","Good","Fail",2942,2921.39644205923,0.52612126892123,TRUE
+"C05","retrospective_single_imputation","Poor","Fail",1257,1287.95164977142,-1.05776174896395,TRUE
+"C05","retrospective_single_imputation","[MISSING]","Fail",594,615.184729676009,-1.00491901520691,TRUE
+"C05","retrospective_single_imputation","Excellent","Pass",4356,4378.36799344067,-0.768753608369866,TRUE
+"C05","retrospective_single_imputation","Fair","Pass",10183,10192.164828066,-0.233276251260097,TRUE
+"C05","retrospective_single_imputation","Good","Pass",10046,10066.6035579408,-0.52612126892123,TRUE
+"C05","retrospective_single_imputation","Poor","Pass",4469,4438.04835022858,1.05776174896396,TRUE
+"C05","retrospective_single_imputation","[MISSING]","Pass",2141,2119.81527032399,1.00491901520692,TRUE
+"C06","retrospective_single_imputation","High School","Fail",13558,13510.52472,0.731845921676375,TRUE
+"C06","retrospective_single_imputation","Undergraduate","Fail",9053,9100.47528,-0.731845921676375,TRUE
+"C06","retrospective_single_imputation","High School","Pass",46194,46241.47528,-0.731845921676347,TRUE
+"C06","retrospective_single_imputation","Undergraduate","Pass",31195,31147.52472,0.731845921676347,TRUE
+"C07","retrospective_single_imputation","High School","High",7692,7694.86256,-0.0551084370836175,TRUE
+"C07","retrospective_single_imputation","Undergraduate","High",5186,5183.13744,0.0551084370836175,TRUE
+"C07","retrospective_single_imputation","High School","Low",26950,26961.89496,-0.154141807336405,TRUE
+"C07","retrospective_single_imputation","Undergraduate","Low",18173,18161.10504,0.154141807336405,TRUE
+"C07","retrospective_single_imputation","High School","Medium",25110,25095.24248,0.192809216334648,TRUE
+"C07","retrospective_single_imputation","Undergraduate","Medium",16889,16903.75752,-0.192809216334648,TRUE
+"P01","iqr_exclusion_sensitivity","Rural","Fail",1873,1804.16698966408,2.05707566692198,TRUE
+"P01","iqr_exclusion_sensitivity","Suburban","Fail",3196,3192.88747266945,0.0777668139738802,TRUE
+"P01","iqr_exclusion_sensitivity","Urban","Fail",3984,4055.94553766647,-1.72713657472074,TRUE
+"P01","iqr_exclusion_sensitivity","Rural","Pass",6148,6216.83301033592,-2.05707566692199,TRUE
+"P01","iqr_exclusion_sensitivity","Suburban","Pass",10999,11002.1125273305,-0.0777668139738574,TRUE
+"P01","iqr_exclusion_sensitivity","Urban","Pass",14048,13976.0544623335,1.72713657472075,TRUE
+"P02","iqr_exclusion_sensitivity","1","Fail",8245,8293.18500298151,-2.07454662561152,TRUE
+"P02","iqr_exclusion_sensitivity","0","Fail",808,759.814997018485,2.07454662561154,TRUE
+"P02","iqr_exclusion_sensitivity","1","Pass",28625,28576.8149970185,2.07454662561152,TRUE
+"P02","iqr_exclusion_sensitivity","0","Pass",2570,2618.18500298151,-2.07454662561154,TRUE
+"P03","iqr_exclusion_sensitivity","High School","Fail",13558,13510.52472,0.731845921676375,TRUE
+"P03","iqr_exclusion_sensitivity","Undergraduate","Fail",9053,9100.47528,-0.731845921676375,TRUE
+"P03","iqr_exclusion_sensitivity","High School","Pass",46194,46241.47528,-0.731845921676347,TRUE
+"P03","iqr_exclusion_sensitivity","Undergraduate","Pass",31195,31147.52472,0.731845921676347,TRUE
+"C01","iqr_exclusion_sensitivity","Moderate","High",1863,1848.75591333731,0.442456825242339,TRUE
+"C01","iqr_exclusion_sensitivity","Noisy","High",749,766.406479825084,-0.729726753284466,TRUE
+"C01","iqr_exclusion_sensitivity","Quiet","High",2574,2570.83760683761,0.0941020911964641,TRUE
+"C01","iqr_exclusion_sensitivity","Moderate","Low",6508,6478.48847147684,0.617161640794211,TRUE
+"C01","iqr_exclusion_sensitivity","Noisy","Low",2718,2685.67392168555,0.912374771408013,TRUE
+"C01","iqr_exclusion_sensitivity","Quiet","Low",8947,9008.83760683761,-1.23881659821199,TRUE
+"C01","iqr_exclusion_sensitivity","Moderate","Medium",5977,6020.75561518585,-0.922732024284876,TRUE
+"C01","iqr_exclusion_sensitivity","Noisy","Medium",2481,2495.91959848937,-0.424631258717937,TRUE
+"C01","iqr_exclusion_sensitivity","Quiet","Medium",8431,8372.32478632479,1.1853418007516,TRUE
+"C02","iqr_exclusion_sensitivity","Charter","Fail",958,910.96824686941,1.86637569170948,TRUE
+"C02","iqr_exclusion_sensitivity","Private","Fail",3135,3152.84985589346,-0.447277915441514,TRUE
+"C02","iqr_exclusion_sensitivity","Public","Fail",4960,4989.18189723713,-0.700418553871977,TRUE
+"C02","iqr_exclusion_sensitivity","Charter","Pass",3092,3139.03175313059,-1.86637569170948,TRUE
+"C02","iqr_exclusion_sensitivity","Private","Pass",10882,10864.1501441065,0.447277915441514,TRUE
+"C02","iqr_exclusion_sensitivity","Public","Pass",17221,17191.8181027629,0.700418553871955,TRUE
+"C03","iqr_exclusion_sensitivity","Flashcards","High",2536,2468.52265951103,1.8202624522168,TRUE
+"C03","iqr_exclusion_sensitivity","Group Study","High",2350,2392.46173722918,-1.15894217791302,TRUE
+"C03","iqr_exclusion_sensitivity","Practice Tests","High",2373,2400.87954680978,-0.759933191734195,TRUE
+"C03","iqr_exclusion_sensitivity","Self-Reading","High",2362,2406.59163188233,-1.21438103584871,TRUE
+"C03","iqr_exclusion_sensitivity","Summarizing","High",2479,2431.54442456768,1.28738561679609,TRUE
+"C03","iqr_exclusion_sensitivity","Flashcards","Low",1647,1657.58236434109,-0.326103519453744,TRUE
+"C03","iqr_exclusion_sensitivity","Group Study","Low",1662,1606.50839793282,1.73016688774477,TRUE
+"C03","iqr_exclusion_sensitivity","Practice Tests","Low",1608,1612.16085271318,-0.129559352613417,TRUE
+"C03","iqr_exclusion_sensitivity","Self-Reading","Low",1624,1615.99644702842,0.248989570870471,TRUE
+"C03","iqr_exclusion_sensitivity","Summarizing","Low",1584,1632.7519379845,-1.51081057452166,TRUE
+"C03","iqr_exclusion_sensitivity","Flashcards","Medium",4028,4084.89497614788,-1.40752977480858,TRUE
+"C03","iqr_exclusion_sensitivity","Group Study","Medium",3946,3959.029864838,-0.326145610935011,TRUE
+"C03","iqr_exclusion_sensitivity","Practice Tests","Medium",4005,3972.95960047704,0.800931259614543,TRUE
+"C03","iqr_exclusion_sensitivity","Self-Reading","Medium",4019,3982.41192108925,0.9137951211112,TRUE
+"C03","iqr_exclusion_sensitivity","Summarizing","Medium",4025,4023.70363744782,0.0322519147715517,TRUE
+"C04","iqr_exclusion_sensitivity","Daily","Fail",2641,2699.83996720334,-1.53544558752952,TRUE
+"C04","iqr_exclusion_sensitivity","Rarely","Fail",1833,1822.16142417015,0.322708482045001,TRUE
+"C04","iqr_exclusion_sensitivity","Weekly","Fail",4579,4530.99860862652,1.14608659575999,TRUE
+"C04","iqr_exclusion_sensitivity","Daily","Pass",9362,9303.16003279666,1.53544558752952,TRUE
+"C04","iqr_exclusion_sensitivity","Rarely","Pass",6268,6278.83857582985,-0.322708482044994,TRUE
+"C04","iqr_exclusion_sensitivity","Weekly","Pass",15565,15613.0013913735,-1.14608659575997,TRUE
+"C05","iqr_exclusion_sensitivity","Excellent","Fail",1293,1273.82216831498,0.66248154679412,TRUE
+"C05","iqr_exclusion_sensitivity","Fair","Fail",2967,2965.2613760563,0.0450181469284028,TRUE
+"C05","iqr_exclusion_sensitivity","Good","Fail",2942,2928.73115986458,0.34456211986771,TRUE
+"C05","iqr_exclusion_sensitivity","Poor","Fail",1257,1291.18529576414,-1.17435422849953,TRUE
+"C05","iqr_exclusion_sensitivity","Excellent","Pass",4356,4375.17783168502,-0.66248154679412,TRUE
+"C05","iqr_exclusion_sensitivity","Fair","Pass",10183,10184.7386239437,-0.0450181469284146,TRUE
+"C05","iqr_exclusion_sensitivity","Good","Pass",10046,10059.2688401354,-0.344562119867686,TRUE
+"C05","iqr_exclusion_sensitivity","Poor","Pass",4469,4434.81470423587,1.17435422849952,TRUE
+"C06","iqr_exclusion_sensitivity","High School","Fail",13558,13510.52472,0.731845921676375,TRUE
+"C06","iqr_exclusion_sensitivity","Undergraduate","Fail",9053,9100.47528,-0.731845921676375,TRUE
+"C06","iqr_exclusion_sensitivity","High School","Pass",46194,46241.47528,-0.731845921676347,TRUE
+"C06","iqr_exclusion_sensitivity","Undergraduate","Pass",31195,31147.52472,0.731845921676347,TRUE
+"C07","iqr_exclusion_sensitivity","High School","High",7692,7694.86256,-0.0551084370836175,TRUE
+"C07","iqr_exclusion_sensitivity","Undergraduate","High",5186,5183.13744,0.0551084370836175,TRUE
+"C07","iqr_exclusion_sensitivity","High School","Low",26950,26961.89496,-0.154141807336405,TRUE
+"C07","iqr_exclusion_sensitivity","Undergraduate","Low",18173,18161.10504,0.154141807336405,TRUE
+"C07","iqr_exclusion_sensitivity","High School","Medium",25110,25095.24248,0.192809216334648,TRUE
+"C07","iqr_exclusion_sensitivity","Undergraduate","Medium",16889,16903.75752,-0.192809216334648,TRUE

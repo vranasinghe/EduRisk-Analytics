@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>EduRisk Analytics social image</title>
+<style>
+* { box-sizing: border-box; margin: 0; }
+body { width: 1200px; height: 630px; overflow: hidden; background: #fff; color: #10264a; font-family: "Segoe UI", Arial, sans-serif; position: relative; }
+.top { position: absolute; inset: 0 0 auto; height: 400px; background: #1a62b5; color: #fff; overflow: hidden; }
+.words { position: absolute; left: 60px; top: 70px; width: 450px; }
+h1 { font-size: 76px; line-height: 1.02; letter-spacing: -.02em; }
+.words p { font-size: 29px; line-height: 1.35; margin-top: 22px; }
+img { position: absolute; left: 556px; top: 28px; width: 590px; border-radius: 10px; box-shadow: 0 14px 36px rgba(8, 24, 52, .45); }
+.facts { position: absolute; left: 60px; right: 60px; top: 428px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 40px; }
+.facts strong { display: block; font-size: 44px; line-height: 1.1; color: #1a62b5; }
+.facts span { font-size: 22px; line-height: 1.32; display: block; margin-top: 4px; }
+.note { position: absolute; left: 60px; bottom: 22px; font-size: 20px; color: #45536b; }
+</style></head><body>
+<div class="top"><div class="words"><h1>EduRisk Analytics</h1>
+<p>From the risk of failing an exam to a clear alert rule</p></div>
+<img src="screenshots/overview.png" alt=""></div>
+<div class="facts">
+<div><strong>{{marks_rmse}} marks</strong><span>typical error; guessing the average gives {{marks_baseline}}</span></div>
+<div><strong>{{risk_auc_score}}</strong><span>ROC AUC for failing, on {{data_test}} test records</span></div>
+<div><strong>{{cost_recall.1}}%</strong><span>of failing students found, but {{cost_recall.2}}% of all get an alert</span></div>
+</div>
+<p class="note">Synthetic student records and assumed costs. No result for real students.</p>
+</body></html>

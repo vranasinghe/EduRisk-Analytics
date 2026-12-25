@@ -1,0 +1,2 @@
+"cutoff","expected_cost_per_1000","observed_cost_per_1000","uncertain_share","students","different_alerts_bayes_classical","synthetic","simulated_costs"
+0.130434782608696,5551.26520217937,5835.58025642437,0.15743135420679,18173,17,TRUE,TRUE

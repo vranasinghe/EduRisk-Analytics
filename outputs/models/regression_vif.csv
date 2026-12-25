@@ -1,0 +1,25 @@
+"column","vif","definition","synthetic"
+"gender__L3",1.00113734263957,"Individual encoded-column VIF; not factor GVIF",TRUE
+"school_type__L2",1.00100268486047,"Individual encoded-column VIF; not factor GVIF",TRUE
+"family_income__L5",1.01019947120462,"Individual encoded-column VIF; not factor GVIF",TRUE
+"previous_exam_score",1.00825783330018,"Individual encoded-column VIF; not factor GVIF",TRUE
+"attendance_percentage",1.21164833924528,"Individual encoded-column VIF; not factor GVIF",TRUE
+"assignment_completion_rate",1.46044370554895,"Individual encoded-column VIF; not factor GVIF",TRUE
+"class_participation__L3",1.00067400056321,"Individual encoded-column VIF; not factor GVIF",TRUE
+"study_hours_per_day",1.39772079691717,"Individual encoded-column VIF; not factor GVIF",TRUE
+"online_learning_hours",1.00083825242133,"Individual encoded-column VIF; not factor GVIF",TRUE
+"study_consistency__L2",1.44207297668254,"Individual encoded-column VIF; not factor GVIF",TRUE
+"study_consistency__L3",1.44215293046171,"Individual encoded-column VIF; not factor GVIF",TRUE
+"practice_tests_completed",1.14105870357879,"Individual encoded-column VIF; not factor GVIF",TRUE
+"notes_quality__L4",1.00084028422591,"Individual encoded-column VIF; not factor GVIF",TRUE
+"sleep_hours",1.06384372976582,"Individual encoded-column VIF; not factor GVIF",TRUE
+"sleep_quality__L2",1.00092175666122,"Individual encoded-column VIF; not factor GVIF",TRUE
+"physical_activity_hours",1.00090491519668,"Individual encoded-column VIF; not factor GVIF",TRUE
+"break_frequency__L2",1.00099472634175,"Individual encoded-column VIF; not factor GVIF",TRUE
+"stress_level",1.72067415474288,"Individual encoded-column VIF; not factor GVIF",TRUE
+"online_course_hours",1.00131348001094,"Individual encoded-column VIF; not factor GVIF",TRUE
+"exam_difficulty__L2",1.49625734232098,"Individual encoded-column VIF; not factor GVIF",TRUE
+"exam_difficulty__L3",1.49685752290208,"Individual encoded-column VIF; not factor GVIF",TRUE
+"exam_preparation_days",1.00071090572674,"Individual encoded-column VIF; not factor GVIF",TRUE
+"time_management_score",1.02284776932422,"Individual encoded-column VIF; not factor GVIF",TRUE
+"exam_anxiety_level",1.68596862466193,"Individual encoded-column VIF; not factor GVIF",TRUE

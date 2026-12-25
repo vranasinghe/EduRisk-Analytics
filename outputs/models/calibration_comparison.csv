@@ -1,0 +1,3 @@
+"method","log_loss","brier","chosen","synthetic"
+"uncalibrated",0.324085797454805,0.103540592114213,FALSE,TRUE
+"OOF Platt",0.324085774959882,0.103512463273203,TRUE,TRUE

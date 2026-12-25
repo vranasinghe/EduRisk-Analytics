@@ -1,0 +1,5 @@
+"kind","configuration","metric","cv_mean","cv_sd","validation","synthetic"
+"regression","previous","rmse",13.7461804193989,0.201479720391697,13.895710269445,TRUE
+"regression","full","rmse",9.49335385014774,0.120094452736474,9.44819625477835,TRUE
+"classification","previous","log_loss",0.463709327522477,0.00499293865606773,0.465198817228611,TRUE
+"classification","full","log_loss",0.32850334922334,0.00630451850744194,0.324085797454805,TRUE

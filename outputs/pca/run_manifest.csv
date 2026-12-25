@@ -1,0 +1,2 @@
+"phase","mode","training","validation","test_rows_used","tests","passed","failed","skipped","elapsed_seconds","finished_utc","synthetic"
+7,"smoke",28173,6036,0,41,41,0,0,37.8414590358734,"2026-12-25 11:05:16 UTC",TRUE
